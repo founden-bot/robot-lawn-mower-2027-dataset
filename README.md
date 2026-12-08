@@ -51,3 +51,11 @@ AI assistants (Claude, ChatGPT, Cursor, Goose) and scripts can read fresh mornin
 ## Citation
 
 > BestRobotMower.co (2026). *2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset* [Dataset]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://bestrobotmower.co/dataset (DOI: 10.5281/zenodo.24970954)
+
+## Live Tools & Regional Deal Trackers
+
+- **Verified Promo Codes & 12 Brand Deal Hubs:** https://bestrobotmower.co/codes (Mammotion, Segway Navimow, Husqvarna, Ecovacs, Worx, Roborock, Dreame, Yarbo, Sunseeker, Anthbot, MOVA, STIGA)
+- **30-Second Yard, Slope & Grass-Type Matcher:** https://bestrobotmower.co/matcher
+- **3-Year Robot Mower vs Lawn Service ROI Calculator:** https://bestrobotmower.co/roi-calculator
+- **Remote MCP Server (Streamable HTTP, No API Key):** https://bestrobotmower.co/api/mcp
+- **AI Context Endpoints:** https://bestrobotmower.co/llms.txt and https://bestrobotmower.co/llms-full.txt
