@@ -1,0 +1,131 @@
+market,drug_key,store,price,compare_at,currency,available,checked_date
+au,anthbot-m5-lidar,Anthbot Australia,1599,1699,AUD,t,2026-12-08
+au,anthbot-m9-pro,Anthbot Australia,2599,2799,AUD,t,2026-12-08
+au,anthbot-n8,Anthbot Australia,2899,3299,AUD,t,2026-12-08
+au,goat-a2000-lidar-pro,Ecovacs Australia,2499,,AUD,t,2026-12-08
+au,goat-g1,Ecovacs Australia,2999,,AUD,f,2026-12-08
+au,luba-2-awd-5000,Mammotion Australia,4799,,AUD,f,2026-12-08
+au,luba-3-awd,Mammotion Australia,4899,,AUD,t,2026-12-08
+au,luba-3-awd-5000,Mammotion Australia,5599,,AUD,t,2026-12-08
+au,luba-mini-2-awd,Mammotion Australia,3499,,AUD,t,2026-12-08
+au,lymow-one-plus,Lymow Australia,5699,5999,AUD,f,2026-12-08
+au,navimow-h2,Segway Navimow Australia,3599,,AUD,f,2026-12-08
+au,navimow-i105e,Segway Navimow Australia,1799,,AUD,f,2026-12-08
+au,navimow-i2-awd,Segway Navimow Australia,2399,,AUD,f,2026-12-08
+au,navimow-x4,Segway Navimow Australia,5499,,AUD,f,2026-12-08
+au,navimow-x450,Segway Navimow Australia,5999,,AUD,f,2026-12-08
+au,yuka-mini,Mammotion Australia,1899,,AUD,f,2026-12-08
+au,yuka-mini-2,Mammotion Australia,2299,,AUD,t,2026-12-08
+ca,luba-3-awd,Mammotion Canada,3999,,CAD,t,2026-12-08
+ca,luba-3-awd-5000,Mammotion Canada,4699,,CAD,t,2026-12-08
+ca,mova-lidax-pro-800,MOVA Canada,999,1499,CAD,t,2026-12-08
+ca,mova-lidax-ultra-1000,MOVA Canada,1299,1749,CAD,t,2026-12-08
+ca,mova-lidax-ultra-2000,MOVA Canada,1599,2449,CAD,f,2026-12-08
+ca,mova-lidax-ultra-2000-awd,MOVA Canada,2599,3199,CAD,t,2026-12-08
+ca,mova-lidax-ultra-3000-awd,MOVA Canada,2999,3999,CAD,t,2026-12-08
+ca,navimow-i110n,Segway Navimow Canada,1599,,CAD,f,2026-12-08
+ca,navimow-i2-awd,Segway Navimow Canada,1499,,CAD,t,2026-12-08
+ca,navimow-i2-lidar,Segway Navimow Canada,2299,,CAD,t,2026-12-08
+ca,navimow-x330,Segway Navimow Canada,3299,,CAD,f,2026-12-08
+ca,navimow-x350,Segway Navimow Canada,3999,,CAD,f,2026-12-08
+ca,navimow-x390,Segway Navimow Canada,6499,,CAD,f,2026-12-08
+ca,navimow-x4,Segway Navimow Canada,3599,,CAD,t,2026-12-08
+ca,navimow-x450,Segway Navimow Canada,4299,,CAD,t,2026-12-08
+ca,yuka-mini,Mammotion Canada,1079,1499,CAD,f,2026-12-08
+ca,yuka-mini-2,Mammotion Canada,1999,,CAD,f,2026-12-08
+de,anthbot-genie-1000,Anthbot Deutschland,1299,,EUR,f,2026-12-08
+de,anthbot-genie-3000,Anthbot Deutschland,1699,,EUR,f,2026-12-08
+de,anthbot-genie-600e,Anthbot Deutschland,999,,EUR,t,2026-12-08
+de,anthbot-m5,Anthbot Deutschland,499,749,EUR,t,2026-12-08
+de,anthbot-m5-pro,Anthbot Deutschland,999,,EUR,t,2026-12-08
+de,anthbot-m9,Anthbot Deutschland,599,849,EUR,t,2026-12-08
+de,anthbot-m9-pro,Anthbot Deutschland,1299,,EUR,t,2026-12-08
+de,anthbot-n8,Anthbot Deutschland,1599,,EUR,t,2026-12-08
+de,dreame-a3-awd-2000,Dreame Deutschland,1999,,EUR,f,2026-12-08
+de,dreame-a3-awd-pro-3500,Dreame Deutschland,2299,2599,EUR,f,2026-12-08
+de,dreame-a3-awd-pro-5000,Dreame Deutschland,2999,,EUR,f,2026-12-08
+de,goat-a3000,Ecovacs Deutschland,2999,,EUR,f,2026-12-08
+de,goat-a3000-lidar-pro,Ecovacs Deutschland,2299,,EUR,t,2026-12-08
+de,goat-g1,Ecovacs Deutschland,1599,,EUR,f,2026-12-08
+de,goat-o1200,Ecovacs Deutschland,999,,EUR,f,2026-12-08
+de,luba-2-awd-5000,Mammotion Deutschland,2499,2999,EUR,f,2026-12-08
+de,luba-3-awd,Mammotion Deutschland,2249,2699,EUR,t,2026-12-08
+de,luba-3-awd-5000,Mammotion Deutschland,2699,3199,EUR,f,2026-12-08
+de,luba-mini-2-awd,Mammotion Deutschland,1499,1899,EUR,t,2026-12-08
+de,navimow-i105e,Navimow EU,799,999,EUR,f,2026-12-08
+de,navimow-i2-lidar,Navimow Deutschland,1199,,EUR,f,2026-12-08
+de,navimow-i2-lidar,Navimow EU,1199,,EUR,f,2026-12-08
+de,navimow-x330,Navimow Deutschland,2999,,EUR,f,2026-12-08
+de,navimow-x350,Navimow Deutschland,3799,,EUR,f,2026-12-08
+de,navimow-x390,Navimow Deutschland,4999,,EUR,f,2026-12-08
+de,navimow-x4,Navimow EU,2799,,EUR,f,2026-12-08
+de,navimow-x4,Navimow Deutschland,2799,,EUR,f,2026-12-08
+de,navimow-x450,Navimow Deutschland,3199,,EUR,f,2026-12-08
+de,navimow-x450,Navimow EU,3199,,EUR,f,2026-12-08
+de,yuka-mini-2,Mammotion Deutschland,849,1099,EUR,t,2026-12-08
+fr,anthbot-genie-1000,Anthbot France,1299,,EUR,f,2026-12-08
+fr,anthbot-genie-3000,Anthbot France,1699,,EUR,f,2026-12-08
+fr,anthbot-genie-600e,Anthbot France,999,,EUR,t,2026-12-08
+fr,anthbot-m5,Anthbot France,499,749,EUR,t,2026-12-08
+fr,anthbot-m5-pro,Anthbot France,999,,EUR,t,2026-12-08
+fr,anthbot-m9,Anthbot France,599,849,EUR,t,2026-12-08
+fr,anthbot-m9-pro,Anthbot France,1299,,EUR,t,2026-12-08
+fr,anthbot-n8,Anthbot France,1599,,EUR,t,2026-12-08
+fr,dreame-a3-awd-2000,Dreame France,1999,,EUR,f,2026-12-08
+fr,dreame-a3-awd-pro-3500,Dreame France,2599,,EUR,f,2026-12-08
+fr,dreame-a3-awd-pro-5000,Dreame France,2999,,EUR,f,2026-12-08
+fr,eufy-e15,Coolblue BE,925,,EUR,t,2026-12-08
+fr,goat-a3000,Ecovacs France,2999,,EUR,f,2026-12-08
+fr,goat-a3000-lidar-pro,Ecovacs France,2299,,EUR,t,2026-12-08
+fr,goat-a3000-lidar-pro,Coolblue BE,2299,,EUR,t,2026-12-08
+fr,goat-g1,Ecovacs France,1599,,EUR,f,2026-12-08
+fr,goat-o1200,Ecovacs France,999,,EUR,f,2026-12-08
+fr,luba-2-awd-5000,Mammotion France,2499,2999,EUR,t,2026-12-08
+fr,luba-3-awd,Mammotion France,2249,2699,EUR,t,2026-12-08
+fr,luba-3-awd-5000,Mammotion France,2699,3199,EUR,f,2026-12-08
+fr,luba-mini-2-awd,Mammotion France,1499,1899,EUR,t,2026-12-08
+fr,navimow-i2-awd,Coolblue BE,899,,EUR,f,2026-12-08
+fr,navimow-i2-awd,Navimow France,949,,EUR,f,2026-12-08
+fr,navimow-i2-lidar,Navimow France,1199,,EUR,f,2026-12-08
+fr,navimow-i2-lidar,Coolblue BE,1599,,EUR,f,2026-12-08
+fr,navimow-x4,Navimow France,2799,,EUR,f,2026-12-08
+fr,navimow-x450,Navimow France,3199,,EUR,f,2026-12-08
+fr,yuka-mini-2,Mammotion France,849,1099,EUR,t,2026-12-08
+nl,anthbot-genie-1000,Anthbot Nederland,1299,,EUR,f,2026-12-08
+nl,anthbot-genie-3000,Anthbot Nederland,1699,,EUR,f,2026-12-08
+nl,anthbot-genie-600e,Anthbot Nederland,999,,EUR,t,2026-12-08
+nl,anthbot-m5,Anthbot Nederland,499,749,EUR,t,2026-12-08
+nl,anthbot-m5-pro,Anthbot Nederland,999,,EUR,t,2026-12-08
+nl,anthbot-m9,Anthbot Nederland,599,849,EUR,t,2026-12-08
+nl,anthbot-m9-pro,Anthbot Nederland,1299,,EUR,t,2026-12-08
+nl,anthbot-n8,Anthbot Nederland,1599,,EUR,t,2026-12-08
+nl,dreame-a3-awd-2000,Dreame Nederland,1999,,EUR,f,2026-12-08
+nl,dreame-a3-awd-pro-3500,Dreame Nederland,2299,2599,EUR,f,2026-12-08
+nl,eufy-e15,Coolblue,925,,EUR,t,2026-12-08
+nl,eufy-e15,Coolblue BE,925,,EUR,t,2026-12-08
+nl,goat-a3000-lidar-pro,Coolblue,1799,,EUR,t,2026-12-08
+nl,goat-a3000-lidar-pro,Ecovacs Nederland,2299,,EUR,t,2026-12-08
+nl,goat-a3000-lidar-pro,Coolblue BE,2299,,EUR,t,2026-12-08
+nl,goat-o1200,Ecovacs Nederland,999,,EUR,f,2026-12-08
+nl,luba-3-awd,Mammotion Nederland,2249,2699,EUR,t,2026-12-08
+nl,luba-3-awd-5000,Mammotion Nederland,2699,3199,EUR,f,2026-12-08
+nl,luba-mini-2-awd,Mammotion Nederland,1499,1899,EUR,t,2026-12-08
+nl,navimow-i2-awd,Coolblue BE,899,,EUR,f,2026-12-08
+nl,navimow-i2-awd,Coolblue,899,,EUR,f,2026-12-08
+nl,navimow-i2-lidar,Navimow Nederland,1099,,EUR,f,2026-12-08
+nl,navimow-i2-lidar,Coolblue BE,1599,,EUR,f,2026-12-08
+nl,navimow-x4,Navimow Nederland,2799,,EUR,f,2026-12-08
+nl,navimow-x450,Navimow Nederland,3199,,EUR,f,2026-12-08
+nl,yuka-mini-2,Mammotion Nederland,849,1099,EUR,t,2026-12-08
+uk,eufy-e15,eufy UK,1499,,GBP,t,2026-12-08
+uk,eufy-e15-gen-2,eufy UK,1499,,GBP,t,2026-12-08
+uk,goat-o1200,Ecovacs UK,949,,GBP,f,2026-12-08
+uk,luba-2-awd-5000,Mammotion UK,2699,,GBP,f,2026-12-08
+uk,luba-3-awd,Mammotion UK,2099,2399,GBP,t,2026-12-08
+uk,luba-3-awd-5000,Mammotion UK,2599,2899,GBP,f,2026-12-08
+uk,luba-mini-2-awd,Mammotion UK,1499,1699,GBP,t,2026-12-08
+uk,lymow-one-plus,Lymow UK,2599,2999,GBP,f,2026-12-08
+uk,navimow-x350,Segway Navimow UK,2699,,GBP,f,2026-12-08
+uk,navimow-x450,Segway Navimow UK,2899,,GBP,f,2026-12-08
+uk,yuka-mini,Mammotion UK,1049,,GBP,f,2026-12-08
+uk,yuka-mini-2,Mammotion UK,999,1199,GBP,f,2026-12-08
