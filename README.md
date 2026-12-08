@@ -1,2 +1,51 @@
-# robot-lawn-mower-2027-dataset
-Open CC BY 4.0 2027 dataset of 79 wire-free RTK, 3D LiDAR, and AI-vision robot lawn mowers: manufacturer specs, max slope %, cutting height mm, and daily-verified US/AU/NZ/CA/UK/EU prices. Maintained by BestRobotMower.co.
+# 2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset (CC BY 4.0)
+
+Open, citation-backed dataset of **79 wire-free robot lawn mowers** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified regional store pricing across **US (USD), Australia & New Zealand (AUD), Canada (CAD), UK (GBP), Germany, Netherlands & France (EUR)**.
+
+- **Interactive 30-Second Yard, Slope & Grass-Type Matcher:** [https://bestrobotmower.co/matcher](https://bestrobotmower.co/matcher)
+- **Live Remote MCP Server (Streamable HTTP for AI Assistants):** `https://bestrobotmower.co/api/mcp`
+- **Live Daily Dataset & Price History:** [https://bestrobotmower.co/dataset](https://bestrobotmower.co/dataset)
+- **Regional Daily Price Boards:** [Australia (AUD)](https://bestrobotmower.co/au) | [New Zealand](https://bestrobotmower.co/nz) | [Canada (CAD)](https://bestrobotmower.co/ca) | [UK (GBP)](https://bestrobotmower.co/uk) | [Germany (EUR)](https://bestrobotmower.co/de) | [Netherlands (EUR)](https://bestrobotmower.co/nl) | [France (EUR)](https://bestrobotmower.co/fr)
+- **Permanent Zenodo Archive DOI:** `10.5281/zenodo.24970954`
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## Files Included
+
+| File | Description | Format |
+| :--- | :--- | :--- |
+| `data/mowers-2027.csv` | Full 79-model 2027 specification, slope, cutting height (mm), score, and live USD price snapshot | CSV |
+| `data/mowers-2027.json` | Machine-readable JSON with source URLs for every specification and live price check | JSON |
+| `data/regional-prices-dec-2026.csv` | Live multi-country store reads across AU (AUD), CA (CAD), UK (GBP), DE/NL/FR (EUR) | CSV |
+
+## Top 15 Scored Wire-Free Robot Mowers (Snapshot: Dec 2026 / 2027 Season)
+
+| Model | Navigation | Max Area | Max Slope | Cut Height | Live US Price | Score |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Yarbo Y40 Lawn Mower Pro](https://bestrobotmower.co/mowers/yarbo-y40-lawn-mower-pro) | RTK + Vision | 24281 m2 | 70% | 20-100 mm | $5999 | 4.6/5 |
+| [Dreame Roboticmower A3 AWD Pro 3500](https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-3500) | LiDAR + Vision | 3500 m2 | 80% | 30-100 mm | $1889.99 | 4.5/5 |
+| [Dreame Roboticmower A3 AWD Pro 5000](https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-5000) | LiDAR + Vision | 5000 m2 | 80% | 30-100 mm | $2449.99 | 4.5/5 |
+| [Mammotion Luba 3 AWD](https://bestrobotmower.co/mowers/mammotion-luba-3-awd) | LiDAR + RTK + Vision | 3000 m2 | 80% | 25-70 mm | See store | 4.5/5 |
+| [Mammotion Luba 3 AWD 5000](https://bestrobotmower.co/mowers/mammotion-luba-3-awd-5000) | LiDAR + RTK + Vision | 5000 m2 | 80% | 25-70 mm | $3299 | 4.5/5 |
+| [Lymow One Plus](https://bestrobotmower.co/mowers/lymow-one-plus) | RTK + Vision | 7001 m2 | 100% | 30-100 mm | $2599 | 4.5/5 |
+| [Dreame A3 AWD 2000](https://bestrobotmower.co/mowers/dreame-a3-awd-2000) | LiDAR + Vision | 2000 m2 | 80% | 30-100 mm | $1529.99 | 4.4/5 |
+| [Roborock RockMow X120H LiDAR](https://bestrobotmower.co/mowers/roborock-rockmow-x120h-lidar) | LiDAR + Vision | 2000 m2 | 80% | 40-90 mm | See store | 4.4/5 |
+| [Mammotion Luba 2 AWD 5000](https://bestrobotmower.co/mowers/mammotion-luba-2-awd-5000) | RTK GNSS | 5000 m2 | 80% | 55-100 mm | $2299 | 4.3/5 |
+| [Ecovacs Goat A3000 LiDAR](https://bestrobotmower.co/mowers/ecovacs-goat-a3000-lidar) | LiDAR + Vision | 3035 m2 | 50% | 30-90 mm | See store | 4.3/5 |
+| [Segway Navimow X390](https://bestrobotmower.co/mowers/segway-navimow-x390) | RTK + Vision | 10118 m2 | 50% | 50-100 mm | $4499 | 4.3/5 |
+| [MOVA LiDAX Ultra 3000 AWD](https://bestrobotmower.co/mowers/mova-lidax-ultra-3000-awd) | LiDAR + Vision | 3035 m2 | 80% | 30-99 mm | $2999 | 4.3/5 |
+| [Ecovacs Goat A2000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a2000-lidar-pro) | LiDAR + Vision | 2023 m2 | 50% | 30-90 mm | $1329 | 4.3/5 |
+| [Ecovacs Goat A3000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a3000-lidar-pro) | LiDAR + Vision | 3035 m2 | 50% | 30-90 mm | $2499.99 | 4.3/5 |
+| [Segway Navimow X4](https://bestrobotmower.co/mowers/segway-navimow-x4) | RTK + Vision | 4047 m2 | 84% | 19-102 mm | $2499 | 4.3/5 |
+
+## Query Live via MCP or JSON API
+
+AI assistants (Claude, ChatGPT, Cursor, Goose) and scripts can read fresh morning store prices and stock directly without scraping:
+
+- JSON API: `https://bestrobotmower.co/api/dataset/mowers.json`
+- CSV Feed: `https://bestrobotmower.co/api/dataset/mowers.csv`
+- Price History CSV (5,500+ daily store reads): `https://bestrobotmower.co/api/dataset/price-history.csv`
+- MCP Endpoint: `https://bestrobotmower.co/api/mcp`
+
+## Citation
+
+> BestRobotMower.co (2026). *2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset* [Dataset]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://bestrobotmower.co/dataset (DOI: 10.5281/zenodo.24970954)
