@@ -3,6 +3,8 @@
 Open, citation-backed dataset of **79 wire-free robot lawn mowers** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified regional store pricing across **US (USD), Australia & New Zealand (AUD), Canada (CAD), UK (GBP), Germany, Netherlands & France (EUR)**.
 
 - **Interactive 30-Second Yard, Slope & Grass-Type Matcher:** [https://bestrobotmower.co/matcher](https://bestrobotmower.co/matcher)
+- **3-Year Robot Mower vs Lawn Service ROI Calculator:** [https://bestrobotmower.co/roi-calculator](https://bestrobotmower.co/roi-calculator)
+- **2027 RTK vs 3D LiDAR vs AI Vision Benchmark:** [BENCHMARK-2027-RTK-VS-LIDAR.md](https://github.com/founden-bot/robot-lawn-mower-2027-dataset/blob/main/BENCHMARK-2027-RTK-VS-LIDAR.md)
 - **Live Remote MCP Server (Streamable HTTP for AI Assistants):** `https://bestrobotmower.co/api/mcp`
 - **Live Daily Dataset & Price History:** [https://bestrobotmower.co/dataset](https://bestrobotmower.co/dataset)
 - **Regional Daily Price Boards:** [Australia (AUD)](https://bestrobotmower.co/au) | [New Zealand](https://bestrobotmower.co/nz) | [Canada (CAD)](https://bestrobotmower.co/ca) | [UK (GBP)](https://bestrobotmower.co/uk) | [Germany (EUR)](https://bestrobotmower.co/de) | [Netherlands (EUR)](https://bestrobotmower.co/nl) | [France (EUR)](https://bestrobotmower.co/fr)
