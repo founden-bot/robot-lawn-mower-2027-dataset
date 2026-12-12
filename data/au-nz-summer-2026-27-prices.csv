@@ -1,0 +1,7 @@
+model,slug,store,currency,price_aud_incl_gst,in_stock,rated_area_m2,max_slope_pct,navigation,read_date,url
+GOKO M6 AWD,goko-m6-awd,GOKO Australia,AUD,3999,true,10000,90,RTK + Vision,2026-12-12,https://bestrobotmower.co/au
+Mammotion Yuka Mini 2,mammotion-yuka-mini-2,Mammotion Australia,AUD,2299,true,1000,45,Vision + RTK,2026-12-12,https://bestrobotmower.co/au/mammotion-yuka-mini-2
+Mammotion Luba Mini 2 AWD,mammotion-luba-mini-2-awd,Mammotion Australia,AUD,3499,true,1500,80,Vision + RTK AWD,2026-12-12,https://bestrobotmower.co/au/mammotion-luba-mini-2-awd
+Mammotion Luba 3 AWD,mammotion-luba-3-awd,Mammotion Australia,AUD,4899,true,3000,80,LiDAR + RTK + Vision AWD,2026-12-12,https://bestrobotmower.co/au/mammotion-luba-3-awd
+Mammotion Luba 3 AWD 5000,mammotion-luba-3-awd-5000,Mammotion Australia,AUD,5599,true,5000,80,LiDAR + RTK + Vision AWD,2026-12-12,https://bestrobotmower.co/au/mammotion-luba-3-awd-5000
+Anthbot M5 LiDAR,anthbot-m5-lidar,Australia retail,AUD,1599,true,500,45,3D LiDAR,2026-12-12,https://bestrobotmower.co/au
