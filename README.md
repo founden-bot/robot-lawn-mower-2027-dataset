@@ -1,5 +1,11 @@
 # 2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset (CC BY 4.0)
 
+## Peak-Summer Australia & New Zealand Benchmark (Dec 2026 - Feb 2027, AUD incl. GST)
+- **[Australia & New Zealand Summer 2026-2027 Guide (`AUSTRALIA-NZ-SUMMER-2026-2027.md`)](./AUSTRALIA-NZ-SUMMER-2026-2027.md)** — live AUD store prices (GOKO M6 AWD A$3,999 / 90% slope, Mammotion Yuka Mini 2 A$2,299, Luba Mini 2 AWD A$3,499, Luba 3 AWD A$4,899, Anthbot M5 LiDAR from A$1,599), Sir Walter Buffalo & Kikuyu cut heights, and AU/NZ shipping checks.
+- **[AU/NZ Summer Prices CSV (`data/au-nz-summer-2026-27-prices.csv`)](./data/au-nz-summer-2026-27-prices.csv)**
+- Live boards: [Australia (AUD)](https://bestrobotmower.co/au?utm_source=github-readme-anz) | [New Zealand](https://bestrobotmower.co/nz?utm_source=github-readme-anz) | [AU Summer Deals](https://bestrobotmower.co/au/summer-deals?utm_source=github-readme-anz)
+
+
 Open, citation-backed dataset of **79 wire-free robot lawn mowers** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified regional store pricing across **US (USD), Australia & New Zealand (AUD), Canada (CAD), UK (GBP), Germany, Netherlands & France (EUR)**.
 
 - **Interactive 30-Second Yard, Slope & Grass-Type Matcher:** [https://bestrobotmower.co/matcher](https://bestrobotmower.co/matcher)
