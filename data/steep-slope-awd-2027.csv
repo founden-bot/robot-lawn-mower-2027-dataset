@@ -1,0 +1,16 @@
+brand,model,max_slope_pct,all_wheel_drive,max_coverage_m2,cut_height_min_mm,cut_height_max_mm,navigation_type,price_usd,price_provider,bestrobotmower_score,model_page_url
+Lymow,Lymow One Plus,100,,7001,30,100,RTK + Vision,2599,Lymow Store,4.4,https://bestrobotmower.co/mowers/lymow-one-plus
+GOKO,GOKO M6 AWD,90,,10000,25,100,RTK + Vision,3499,GOKO Store,4.5,https://bestrobotmower.co/mowers/goko-m6-awd
+Segway,Segway Navimow X450,84,True,6070,19,102,RTK + Vision,2999,Segway Navimow Store,4.3,https://bestrobotmower.co/mowers/segway-navimow-x450
+Segway,Segway Navimow X4,84,True,4047,19,102,RTK + Vision,2499,Segway Navimow Store,4.2,https://bestrobotmower.co/mowers/segway-navimow-x4
+Worx,Worx Landroid Vision Cloud 4WD WR346,83,True,6000,40,90,RTK + Vision,3699.99,Worx Store,4.3,https://bestrobotmower.co/mowers/worx-landroid-vision-cloud-4wd-wr346
+Worx,Worx Landroid Vision Cloud 4WD WR344,83,True,4000,40,90,RTK + Vision,2999.99,Worx Store,4.2,https://bestrobotmower.co/mowers/worx-landroid-vision-cloud-4wd-wr344
+Worx,Worx Landroid Vision Cloud 4WD WR342,83,True,2000,40,90,RTK + Vision,2299.99,Worx Store,4,https://bestrobotmower.co/mowers/worx-landroid-vision-cloud-4wd-wr342
+Worx,Worx Landroid Vision Cloud 4WD WR341,83,True,1000,40,90,RTK + Vision,1999.99,Worx Store,3.6,https://bestrobotmower.co/mowers/worx-landroid-vision-cloud-4wd-wr341
+Dreame,Dreame Roboticmower A3 AWD Pro 3500,80,True,3500,30,100,LiDAR + Vision,,,4.5,https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-3500
+Dreame,Dreame Roboticmower A3 AWD Pro 5000,80,True,5000,30,100,LiDAR + Vision,,,4.5,https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-5000
+MOVA,MOVA LiDAX Ultra 3000 AWD,80,True,3035,30,99,LiDAR + Vision,,,4.5,https://bestrobotmower.co/mowers/mova-lidax-ultra-3000-awd
+Mammotion,Mammotion Luba 3 AWD,80,True,3000,25,70,LiDAR + RTK + Vision,,,4.5,https://bestrobotmower.co/mowers/mammotion-luba-3-awd
+Mammotion,Mammotion Luba 3 AWD 5000,80,True,5000,25,70,LiDAR + RTK + Vision,3299,Mammotion Store,4.5,https://bestrobotmower.co/mowers/mammotion-luba-3-awd-5000
+Dreame,Dreame A3 AWD,80,True,1000,30,100,LiDAR + Vision,,,4.4,https://bestrobotmower.co/mowers/dreame-a3-awd
+Dreame,Dreame A3 AWD 2000,80,True,2000,30,100,LiDAR + Vision,,,4.4,https://bestrobotmower.co/mowers/dreame-a3-awd-2000
