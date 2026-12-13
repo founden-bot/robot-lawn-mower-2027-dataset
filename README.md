@@ -65,3 +65,15 @@ AI assistants (Claude, ChatGPT, Cursor, Goose) and scripts can read fresh mornin
 - **3-Year Robot Mower vs Lawn Service ROI Calculator:** https://bestrobotmower.co/roi-calculator
 - **Remote MCP Server (Streamable HTTP, No API Key):** https://bestrobotmower.co/api/mcp
 - **AI Context Endpoints:** https://bestrobotmower.co/llms.txt and https://bestrobotmower.co/llms-full.txt
+
+## Price and performance benchmarks (13 December 2026)
+
+36 open benchmarks cut from one day's store reads, each a page on GitHub Pages: Australia and New Zealand summer
+buying (price per m², steep slopes, AWD, large blocks, small lawns, LiDAR, wire-free RTK, Kikuyu and Buffalo cut
+height, sale price vs store list price, stock board, New Zealand delivery, score and area per A$1,000, and one page
+per in-stock Australian model against its nearest rivals), the UK, Germany, France and the Netherlands (price per m²
+and steep slopes), and the US holiday season (price per m² by lawn size, AWD, LiDAR, score per $1,000).
+
+Index: https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/
+(list as JSON: `docs/benchmarks/benchmarks.json`). Live prices: https://bestrobotmower.co
+

@@ -1,0 +1,218 @@
+[
+ {
+  "slug": "au-robot-mower-price-per-m2-2026-27",
+  "title": "Australia robot mower price per m\u00b2 benchmark, summer 2026-27",
+  "family": "value",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-robot-mower-price-per-m2-2026-27.html"
+ },
+ {
+  "slug": "au-steep-slope-robot-mower-benchmark-2026-27",
+  "title": "Australia steep-slope robot mower benchmark 2026-27",
+  "family": "steep",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-steep-slope-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-awd-robot-mower-benchmark-2026-27",
+  "title": "Australia all-wheel-drive robot mower benchmark 2026-27",
+  "family": "awd",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-awd-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-large-block-robot-mower-benchmark-2026-27",
+  "title": "Australia large-block robot mower benchmark (3,000 m\u00b2 and up) 2026-27",
+  "family": "large",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-large-block-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-small-lawn-robot-mower-benchmark-2026-27",
+  "title": "Australia small-lawn robot mower benchmark (up to 1,000 m\u00b2) 2026-27",
+  "family": "small",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-small-lawn-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-lidar-robot-mower-benchmark-2026-27",
+  "title": "Australia LiDAR robot mower benchmark 2026-27",
+  "family": "lidar",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-lidar-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-wire-free-rtk-robot-mower-benchmark-2026-27",
+  "title": "Australia wire-free RTK robot mower benchmark 2026-27",
+  "family": "rtk",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-wire-free-rtk-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-kikuyu-buffalo-cut-height-robot-mower-benchmark-2026-27",
+  "title": "Australia Kikuyu and Buffalo cut-height robot mower benchmark 2026-27",
+  "family": "cut",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-kikuyu-buffalo-cut-height-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-robot-mower-price-vs-list-benchmark-2026-27",
+  "title": "Australia robot mower sale price vs store list price, December 2026",
+  "family": "list",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-robot-mower-price-vs-list-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-robot-mower-stock-board-summer-2026-27",
+  "title": "Australia robot mower stock board, summer 2026-27",
+  "family": "stock",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-robot-mower-stock-board-summer-2026-27.html"
+ },
+ {
+  "slug": "nz-robot-mower-delivery-benchmark-summer-2026-27",
+  "title": "New Zealand robot mower delivery benchmark, summer 2026-27",
+  "family": "nz",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/nz-robot-mower-delivery-benchmark-summer-2026-27.html"
+ },
+ {
+  "slug": "au-robot-mower-score-per-dollar-benchmark-2026-27",
+  "title": "Australia robot mower score per A$1,000 benchmark 2026-27",
+  "family": "score",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-robot-mower-score-per-dollar-benchmark-2026-27.html"
+ },
+ {
+  "slug": "au-robot-mower-area-per-1000-benchmark-2026-27",
+  "title": "Australia robot mower lawn area per A$1,000 benchmark 2026-27",
+  "family": "coverage",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/au-robot-mower-area-per-1000-benchmark-2026-27.html"
+ },
+ {
+  "slug": "goko-m6-awd-au-price-performance-benchmark-2026-27",
+  "title": "GOKO M6 AWD Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/goko-m6-awd-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "mammotion-luba-3-awd-au-price-performance-benchmark-2026-27",
+  "title": "Mammotion Luba 3 AWD Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/mammotion-luba-3-awd-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "mammotion-luba-3-awd-5000-au-price-performance-benchmark-2026-27",
+  "title": "Mammotion Luba 3 AWD 5000 Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/mammotion-luba-3-awd-5000-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "ecovacs-goat-a2000-lidar-pro-au-price-performance-benchmark-2026-27",
+  "title": "Ecovacs Goat A2000 LiDAR PRO Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/ecovacs-goat-a2000-lidar-pro-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "mammotion-luba-mini-2-awd-au-price-performance-benchmark-2026-27",
+  "title": "Mammotion Luba Mini 2 AWD Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/mammotion-luba-mini-2-awd-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "anthbot-m5-lidar-au-price-performance-benchmark-2026-27",
+  "title": "Anthbot M5 LiDAR Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/anthbot-m5-lidar-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "mammotion-yuka-mini-2-au-price-performance-benchmark-2026-27",
+  "title": "Mammotion Yuka Mini 2 Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/mammotion-yuka-mini-2-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "anthbot-m9-pro-au-price-performance-benchmark-2026-27",
+  "title": "Anthbot M9 PRO Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/anthbot-m9-pro-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "anthbot-n8-au-price-performance-benchmark-2026-27",
+  "title": "Anthbot N8 Australia price and performance benchmark 2026-27",
+  "family": "model",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/anthbot-n8-au-price-performance-benchmark-2026-27.html"
+ },
+ {
+  "slug": "uk-robot-mower-price-per-m2-2026-27",
+  "title": "the United Kingdom robot mower price per m\u00b2 benchmark, winter 2026-27",
+  "family": "value",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/uk-robot-mower-price-per-m2-2026-27.html"
+ },
+ {
+  "slug": "uk-steep-slope-robot-mower-benchmark-2026-27",
+  "title": "the United Kingdom steep-slope robot mower benchmark 2026-27",
+  "family": "steep",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/uk-steep-slope-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "de-robot-mower-price-per-m2-2026-27",
+  "title": "Germany robot mower price per m\u00b2 benchmark, winter 2026-27",
+  "family": "value",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/de-robot-mower-price-per-m2-2026-27.html"
+ },
+ {
+  "slug": "de-steep-slope-robot-mower-benchmark-2026-27",
+  "title": "Germany steep-slope robot mower benchmark 2026-27",
+  "family": "steep",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/de-steep-slope-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "fr-robot-mower-price-per-m2-2026-27",
+  "title": "France robot mower price per m\u00b2 benchmark, winter 2026-27",
+  "family": "value",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/fr-robot-mower-price-per-m2-2026-27.html"
+ },
+ {
+  "slug": "fr-steep-slope-robot-mower-benchmark-2026-27",
+  "title": "France steep-slope robot mower benchmark 2026-27",
+  "family": "steep",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/fr-steep-slope-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "nl-robot-mower-price-per-m2-2026-27",
+  "title": "the Netherlands robot mower price per m\u00b2 benchmark, winter 2026-27",
+  "family": "value",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/nl-robot-mower-price-per-m2-2026-27.html"
+ },
+ {
+  "slug": "nl-steep-slope-robot-mower-benchmark-2026-27",
+  "title": "the Netherlands steep-slope robot mower benchmark 2026-27",
+  "family": "steep",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/nl-steep-slope-robot-mower-benchmark-2026-27.html"
+ },
+ {
+  "slug": "us-robot-mower-price-per-m2-small-lawns-holiday-2026",
+  "title": "US robot mower price per m\u00b2 benchmark: small lawns up to 1,000 m\u00b2 (quarter acre), holiday 2026",
+  "family": "us-small",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-robot-mower-price-per-m2-small-lawns-holiday-2026.html"
+ },
+ {
+  "slug": "us-robot-mower-price-per-m2-mid-lawns-holiday-2026",
+  "title": "US robot mower price per m\u00b2 benchmark: mid-size lawns 1,000 to 3,000 m\u00b2, holiday 2026",
+  "family": "us-mid",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-robot-mower-price-per-m2-mid-lawns-holiday-2026.html"
+ },
+ {
+  "slug": "us-robot-mower-price-per-m2-large-lawns-holiday-2026",
+  "title": "US robot mower price per m\u00b2 benchmark: large lawns over 3,000 m\u00b2 (0.75 acre), holiday 2026",
+  "family": "us-large",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-robot-mower-price-per-m2-large-lawns-holiday-2026.html"
+ },
+ {
+  "slug": "us-awd-steep-slope-robot-mower-benchmark-holiday-2026",
+  "title": "US AWD and steep-slope robot mower benchmark, holiday 2026",
+  "family": "us-awd",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-awd-steep-slope-robot-mower-benchmark-holiday-2026.html"
+ },
+ {
+  "slug": "us-lidar-robot-mower-benchmark-holiday-2026",
+  "title": "US LiDAR robot mower benchmark, holiday 2026",
+  "family": "us-lidar",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-lidar-robot-mower-benchmark-holiday-2026.html"
+ },
+ {
+  "slug": "us-robot-mower-score-per-dollar-benchmark-holiday-2026",
+  "title": "US robot mower score per $1,000 benchmark, holiday 2026",
+  "family": "us-score",
+  "url": "https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/us-robot-mower-score-per-dollar-benchmark-holiday-2026.html"
+ }
+]
