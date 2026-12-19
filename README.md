@@ -1,79 +1,92 @@
 # 2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset (CC BY 4.0)
 
-## Peak-Summer Australia & New Zealand Benchmark (Dec 2026 - Feb 2027, AUD incl. GST)
-- **[Australia & New Zealand Summer 2026-2027 Guide (`AUSTRALIA-NZ-SUMMER-2026-2027.md`)](./AUSTRALIA-NZ-SUMMER-2026-2027.md)** — live AUD store prices (GOKO M6 AWD A$3,999 / 90% slope, Mammotion Yuka Mini 2 A$2,299, Luba Mini 2 AWD A$3,499, Luba 3 AWD A$4,899, Anthbot M5 LiDAR from A$1,599), Sir Walter Buffalo & Kikuyu cut heights, and AU/NZ shipping checks.
+Open, citation-backed dataset of **93 wire-free robot lawn mowers across 23 brands** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified in-stock local dealer pricing across **US (USD), Australia & New Zealand (AUD/NZD), Canada (CAD), UK (GBP), Germany/Austria, Netherlands/Belgium, and France (EUR)**.
+
+Updated: **19 December 2026** (includes 2026-2027 releases: eufy C15, eufy E15 Gen 2, eufy E18, Gardena smart SILENO free 800 & 1200, Dreame A2, Bosch VISIMOW 18V-200, LawnMaster OcuMow AMD18i-800 Plus, Greenworks AiMowbot C30Z, and Husqvarna Automower iQ / NERA).
+
+## Peak-Summer Australia & New Zealand (Dec 2026 - Feb 2027, AUD / NZD)
+- **[Australia & New Zealand Summer 2026-2027 Guide (`AUSTRALIA-NZ-SUMMER-2026-2027.md`)](./AUSTRALIA-NZ-SUMMER-2026-2027.md)**: live AUD/NZD store prices (GOKO M6 AWD with verified NZ delivery, Mammotion Yuka Mini 2, Luba Mini 2 AWD, Luba 3 AWD, Luba 3 AWD 5000), Sir Walter Buffalo & Kikuyu cut heights, and AU/NZ shipping checks.
 - **[AU/NZ Summer Prices CSV (`data/au-nz-summer-2026-27-prices.csv`)](./data/au-nz-summer-2026-27-prices.csv)**
-- Live boards: [Australia (AUD)](https://bestrobotmower.co/au?utm_source=github-readme-anz) | [New Zealand](https://bestrobotmower.co/nz?utm_source=github-readme-anz) | [AU Summer Deals](https://bestrobotmower.co/au/summer-deals?utm_source=github-readme-anz)
+- Live peak-summer boards: [Australia (AUD)](https://bestrobotmower.co/au?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Australia Summer Deals](https://bestrobotmower.co/au/summer-deals?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [New Zealand Delivery Board](https://bestrobotmower.co/nz?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
 
+## Early-Bird Europe & UK Pre-Season Stock (DE, UK, NL, FR, Dec 2026 - Mar 2027)
+- **United Kingdom (GBP incl. VAT):** [UK Live Board](https://bestrobotmower.co/uk?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [UK Winter Clearance Deals](https://bestrobotmower.co/uk/winter-clearance-deals-uk?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [eufy C15 vs eufy E15 vs Gardena SILENO free vs Bosch VISIMOW UK Guide](https://bestrobotmower.co/blog/eufy-c15-vs-eufy-e15-vs-gardena-sileno-free-bosch-visimow-uk-2027?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
+- **Germany & Austria (EUR inkl. MwSt.):** [Deutschland Live Board](https://bestrobotmower.co/de?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [DE Winter-Angebote](https://bestrobotmower.co/de/winter-angebote?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Husqvarna NERA vs Gardena SILENO free vs eufy E18/C15 DE Guide](https://bestrobotmower.co/blog/husqvarna-automower-nera-vs-gardena-sileno-free-eufy-deutschland-2027-de?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
+- **Netherlands & Belgium (EUR incl. btw):** [Nederland Live Board](https://bestrobotmower.co/nl?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [NL Winteraanbiedingen](https://bestrobotmower.co/nl/winter-aanbiedingen?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Dreame A1 Pro vs A2 vs eufy E18 vs Gardena SILENO free NL Guide](https://bestrobotmower.co/blog/dreame-a1-pro-vs-dreame-a2-vs-eufy-e18-gardena-sileno-free-robotmaaier-2027-nl?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
+- **France (EUR TTC):** [France Live Board](https://bestrobotmower.co/fr?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Promos Hiver](https://bestrobotmower.co/fr/promos-hiver-robot-tondeuse?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
+- **United States & Canada:** [US Deals & Codes](https://bestrobotmower.co/deals?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Greenworks AiMowbot C30Z vs Segway Navimow vs Mammotion LUBA US Guide](https://bestrobotmower.co/blog/greenworks-aimowbot-c30z-vs-segway-navimow-mammotion-us-2027?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027) | [Canada (CAD)](https://bestrobotmower.co/ca?utm_source=github&utm_medium=readme&utm_campaign=dataset-2027)
 
-Open, citation-backed dataset of **79 wire-free robot lawn mowers** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified regional store pricing across **US (USD), Australia & New Zealand (AUD), Canada (CAD), UK (GBP), Germany, Netherlands & France (EUR)**.
+## Query Live via Remote MCP Server (Claude, Perplexity, Gemini, Cursor, Windsurf, Cline, ChatGPT)
 
-- **Interactive 30-Second Yard, Slope & Grass-Type Matcher:** [https://bestrobotmower.co/matcher](https://bestrobotmower.co/matcher)
-- **3-Year Robot Mower vs Lawn Service ROI Calculator:** [https://bestrobotmower.co/roi-calculator](https://bestrobotmower.co/roi-calculator)
-- **2027 RTK vs 3D LiDAR vs AI Vision Benchmark:** [BENCHMARK-2027-RTK-VS-LIDAR.md](https://github.com/founden-bot/robot-lawn-mower-2027-dataset/blob/main/BENCHMARK-2027-RTK-VS-LIDAR.md)
-- **Live Remote MCP Server (Streamable HTTP for AI Assistants):** `https://bestrobotmower.co/api/mcp`
-- **Live Daily Dataset & Price History:** [https://bestrobotmower.co/dataset](https://bestrobotmower.co/dataset)
-- **Regional Daily Price Boards:** [Australia (AUD)](https://bestrobotmower.co/au) | [New Zealand](https://bestrobotmower.co/nz) | [Canada (CAD)](https://bestrobotmower.co/ca) | [UK (GBP)](https://bestrobotmower.co/uk) | [Germany (EUR)](https://bestrobotmower.co/de) | [Netherlands (EUR)](https://bestrobotmower.co/nl) | [France (EUR)](https://bestrobotmower.co/fr)
-- **Permanent Zenodo Archive DOI:** `10.5281/zenodo.24970954`
-- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+Connect any MCP client with **no API key and no sign-in** using Streamable HTTP:
+
+- **MCP Endpoint:** `https://bestrobotmower.co/api/mcp`
+- **MCP Server Card (2026 spec):** `https://bestrobotmower.co/.well-known/mcp/server-card.json`
+- **Legacy MCP Manifest / A2A Agent Card:** `https://bestrobotmower.co/.well-known/mcp.json` | `https://bestrobotmower.co/.well-known/agent-card.json`
+- **AI Context Files:** `https://bestrobotmower.co/llms.txt` | `https://bestrobotmower.co/llms-full.txt`
+- **OpenAPI 3.1 Spec:** `https://bestrobotmower.co/openapi.json`
+- **Live JSON & CSV Feeds:** `https://bestrobotmower.co/api/dataset/mowers.json` | `https://bestrobotmower.co/api/dataset/mowers.csv` | `https://bestrobotmower.co/api/dataset/price-history.csv`
+
+### 19 Read-Only MCP Tools (v1.2.0)
+- `get_regional_in_stock_mowers`: Live local-currency in-stock dealers for `au`, `nz` (with verified NZ delivery), `uk`, `de`, `nl`, `fr`, and `ca`, filtered by local budget, lawn area m2, slope %, and tree canopy.
+- `list_robot_mowers`, `get_robot_mower`, `compare_robot_mowers`, `recommend_robot_mower`, `list_robot_mower_deals`
+- Interactive yard & ROI calculators: `mower_finder_quiz`, `rtk_vs_lidar_vs_wire_calculator`, `yard_runtime_calculator`, `grass_blade_advisor`, `five_year_tco_calculator`, `match_robot_mower_by_yard`, `rtk_vs_wire_savings_calculator`, `yard_size_slope_matcher`, `landscaper_vs_automation_roi`, `slope_canopy_spec_checker`, `annual_running_cost_calculator`, `multi_zone_yard_planner`, `mower_vs_lawn_service_roi`
+
+```json
+{
+  "mcpServers": {
+    "bestrobotmower": {
+      "type": "streamable-http",
+      "url": "https://bestrobotmower.co/api/mcp"
+    }
+  }
+}
+```
 
 ## Files Included
 
 | File | Description | Format |
 | :--- | :--- | :--- |
-| `data/mowers-2027.csv` | Full 79-model 2027 specification, slope, cutting height (mm), score, and live USD price snapshot | CSV |
+| `data/mowers-2027.csv` | Full 93-model 2027 specification, slope, cutting height (mm), score, and live USD price snapshot | CSV |
 | `data/mowers-2027.json` | Machine-readable JSON with source URLs for every specification and live price check | JSON |
-| `data/regional-prices-dec-2026.csv` | Live multi-country store reads across AU (AUD), CA (CAD), UK (GBP), DE/NL/FR (EUR) | CSV |
+| `data/regional-prices-dec-2026.csv` | Multi-country store reads across AU (AUD), CA (CAD), UK (GBP), DE/NL/FR (EUR) | CSV |
+| `data/au-nz-summer-2026-27-prices.csv` | Peak-summer Australia & New Zealand local dealer snapshot | CSV |
 
-## Top 15 Scored Wire-Free Robot Mowers (Snapshot: Dec 2026 / 2027 Season)
+## Top 15 Scored Wire-Free Robot Mowers (Snapshot: 19 Dec 2026 / 2027 Season)
 
 | Model | Navigation | Max Area | Max Slope | Cut Height | Live US Price | Score |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Yarbo Y40 Lawn Mower Pro](https://bestrobotmower.co/mowers/yarbo-y40-lawn-mower-pro) | RTK + Vision | 24281 m2 | 70% | 20-100 mm | $5999 | 4.6/5 |
-| [Dreame Roboticmower A3 AWD Pro 3500](https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-3500) | LiDAR + Vision | 3500 m2 | 80% | 30-100 mm | $1889.99 | 4.5/5 |
-| [Dreame Roboticmower A3 AWD Pro 5000](https://bestrobotmower.co/mowers/dreame-roboticmower-a3-awd-pro-5000) | LiDAR + Vision | 5000 m2 | 80% | 30-100 mm | $2449.99 | 4.5/5 |
-| [Mammotion Luba 3 AWD](https://bestrobotmower.co/mowers/mammotion-luba-3-awd) | LiDAR + RTK + Vision | 3000 m2 | 80% | 25-70 mm | See store | 4.5/5 |
-| [Mammotion Luba 3 AWD 5000](https://bestrobotmower.co/mowers/mammotion-luba-3-awd-5000) | LiDAR + RTK + Vision | 5000 m2 | 80% | 25-70 mm | $3299 | 4.5/5 |
-| [Lymow One Plus](https://bestrobotmower.co/mowers/lymow-one-plus) | RTK + Vision | 7001 m2 | 100% | 30-100 mm | $2599 | 4.5/5 |
-| [Dreame A3 AWD 2000](https://bestrobotmower.co/mowers/dreame-a3-awd-2000) | LiDAR + Vision | 2000 m2 | 80% | 30-100 mm | $1529.99 | 4.4/5 |
-| [Roborock RockMow X120H LiDAR](https://bestrobotmower.co/mowers/roborock-rockmow-x120h-lidar) | LiDAR + Vision | 2000 m2 | 80% | 40-90 mm | See store | 4.4/5 |
-| [Mammotion Luba 2 AWD 5000](https://bestrobotmower.co/mowers/mammotion-luba-2-awd-5000) | RTK GNSS | 5000 m2 | 80% | 55-100 mm | $2299 | 4.3/5 |
-| [Ecovacs Goat A3000 LiDAR](https://bestrobotmower.co/mowers/ecovacs-goat-a3000-lidar) | LiDAR + Vision | 3035 m2 | 50% | 30-90 mm | See store | 4.3/5 |
-| [Segway Navimow X390](https://bestrobotmower.co/mowers/segway-navimow-x390) | RTK + Vision | 10118 m2 | 50% | 50-100 mm | $4499 | 4.3/5 |
-| [MOVA LiDAX Ultra 3000 AWD](https://bestrobotmower.co/mowers/mova-lidax-ultra-3000-awd) | LiDAR + Vision | 3035 m2 | 80% | 30-99 mm | $2999 | 4.3/5 |
-| [Ecovacs Goat A2000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a2000-lidar-pro) | LiDAR + Vision | 2023 m2 | 50% | 30-90 mm | $1329 | 4.3/5 |
-| [Ecovacs Goat A3000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-a3000-lidar-pro) | LiDAR + Vision | 3035 m2 | 50% | 30-90 mm | $2499.99 | 4.3/5 |
-| [Segway Navimow X4](https://bestrobotmower.co/mowers/segway-navimow-x4) | RTK + Vision | 4047 m2 | 84% | 19-102 mm | $2499 | 4.3/5 |
+| [Anthbot M5](https://bestrobotmower.co/mowers/anthbot-m5) | - | - | 45% | - | $549 | - |
+| [Anthbot M9](https://bestrobotmower.co/mowers/anthbot-m9) | - | - | 45% | - | $649 | - |
+| [Anthbot Genie 600e](https://bestrobotmower.co/mowers/anthbot-genie-600e) | - | - | 45% | - | $699 | - |
+| [Anthbot M5 LiDAR](https://bestrobotmower.co/mowers/anthbot-m5-lidar) | - | - | 45% | - | $759 | - |
+| [Anthbot Genie 1000](https://bestrobotmower.co/mowers/anthbot-genie-1000) | - | - | 45% | - | $799 | - |
+| [iGarden R35](https://bestrobotmower.co/mowers/igarden-r35) | - | - | 46% | - | $899 | - |
+| [iGarden R55](https://bestrobotmower.co/mowers/igarden-r55) | - | - | 46% | - | $899 | - |
+| [Ecovacs Goat O1000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-o1000-lidar-pro) | - | - | 45% | - | $949 | - |
+| [Segway Navimow i2 AWD](https://bestrobotmower.co/mowers/segway-navimow-i2-awd) | - | - | 45% | - | $999 | - |
+| [Sunseeker V3](https://bestrobotmower.co/mowers/sunseeker-v3) | - | - | 42% | - | $999.99 | - |
+| [Ecovacs Goat O1000 RTK](https://bestrobotmower.co/mowers/ecovacs-goat-o1000-rtk) | - | - | 45% | - | $999.99 | - |
+| [Sunseeker S4](https://bestrobotmower.co/mowers/sunseeker-s4) | - | - | 42% | - | $1054.72 | - |
+| [Segway Navimow i110N](https://bestrobotmower.co/mowers/segway-navimow-i110n) | - | - | 30% | - | $1099 | - |
+| [Airseekers Tron SE](https://bestrobotmower.co/mowers/airseekers-tron-se) | - | - | 60% | - | $1099 | - |
+| [Anthbot M5 PRO](https://bestrobotmower.co/mowers/anthbot-m5-pro) | - | - | 45% | - | $1099 | - |
 
-## Query Live via MCP or JSON API
+## Interactive Buying Tools & Permanent Archives
 
-AI assistants (Claude, ChatGPT, Cursor, Goose) and scripts can read fresh morning store prices and stock directly without scraping:
+- **Interactive 30-Second Yard, Slope & Grass-Type Matcher:** [https://bestrobotmower.co/matcher](https://bestrobotmower.co/matcher)
+- **3-Year Robot Mower vs Lawn Service ROI Calculator:** [https://bestrobotmower.co/roi-calculator](https://bestrobotmower.co/roi-calculator)
+- **Verified Promo Codes & 12 Brand Deal Hubs:** [https://bestrobotmower.co/codes](https://bestrobotmower.co/codes)
+- **Assistant Integration Guide:** [https://bestrobotmower.co/assistants](https://bestrobotmower.co/assistants)
+- **Permanent Zenodo Archive DOI:** `10.5281/zenodo.24970954`
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-- JSON API: `https://bestrobotmower.co/api/dataset/mowers.json`
-- CSV Feed: `https://bestrobotmower.co/api/dataset/mowers.csv`
-- Price History CSV (5,500+ daily store reads): `https://bestrobotmower.co/api/dataset/price-history.csv`
-- MCP Endpoint: `https://bestrobotmower.co/api/mcp`
+## Price and performance benchmarks (GitHub Pages)
+
+36 open CC BY 4.0 benchmarks covering Australia and New Zealand summer buying, the UK, Germany, France, the Netherlands, and the US season:
+- Index: https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/
+- JSON manifest: `docs/benchmarks/benchmarks.json`
 
 ## Citation
 
 > BestRobotMower.co (2026). *2027 Wire-Free Robot Lawn Mower Specs, Slope Ratings & Regional Price Dataset* [Dataset]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://bestrobotmower.co/dataset (DOI: 10.5281/zenodo.24970954)
-
-## Live Tools & Regional Deal Trackers
-
-- **Verified Promo Codes & 12 Brand Deal Hubs:** https://bestrobotmower.co/codes (Mammotion, Segway Navimow, Husqvarna, Ecovacs, Worx, Roborock, Dreame, Yarbo, Sunseeker, Anthbot, MOVA, STIGA)
-- **30-Second Yard, Slope & Grass-Type Matcher:** https://bestrobotmower.co/matcher
-- **3-Year Robot Mower vs Lawn Service ROI Calculator:** https://bestrobotmower.co/roi-calculator
-- **Remote MCP Server (Streamable HTTP, No API Key):** https://bestrobotmower.co/api/mcp
-- **AI Context Endpoints:** https://bestrobotmower.co/llms.txt and https://bestrobotmower.co/llms-full.txt
-
-## Price and performance benchmarks (13 December 2026)
-
-36 open benchmarks cut from one day's store reads, each a page on GitHub Pages: Australia and New Zealand summer
-buying (price per m², steep slopes, AWD, large blocks, small lawns, LiDAR, wire-free RTK, Kikuyu and Buffalo cut
-height, sale price vs store list price, stock board, New Zealand delivery, score and area per A$1,000, and one page
-per in-stock Australian model against its nearest rivals), the UK, Germany, France and the Netherlands (price per m²
-and steep slopes), and the US holiday season (price per m² by lawn size, AWD, LiDAR, score per $1,000).
-
-Index: https://founden-bot.github.io/robot-lawn-mower-2027-dataset/benchmarks/
-(list as JSON: `docs/benchmarks/benchmarks.json`). Live prices: https://bestrobotmower.co
-
