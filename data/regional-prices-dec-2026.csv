@@ -1,74 +1,179 @@
 market,slug,model,store,price,currency,available,checked_date
-au,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Australia,4599,AUD,t,2026-12-19
-au,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Australia,5599,AUD,t,2026-12-19
-au,goko-m6-awd,GOKO M6 AWD,GOKO Australia,3999,AUD,t,2026-12-19
-au,lymow-one-plus,Lymow One Plus,Lymow Australia,5699,AUD,f,2026-12-19
-au,ecovacs-goat-a2000-lidar-pro,Ecovacs Goat A2000 LiDAR PRO,Ecovacs Australia,2999,AUD,t,2026-12-19
-au,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion Australia,4799,AUD,f,2026-12-19
-au,segway-navimow-x450,Segway Navimow X450,Segway Navimow Australia,5999,AUD,f,2026-12-19
-au,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Australia,3499,AUD,t,2026-12-19
-au,segway-navimow-x4,Segway Navimow X4,Segway Navimow Australia,5499,AUD,f,2026-12-19
-au,ecovacs-goat-g1,Ecovacs Goat G1,Ecovacs Australia,2999,AUD,f,2026-12-19
-au,anthbot-m5-lidar,Anthbot M5 LiDAR,Anthbot Australia,1599,AUD,t,2026-12-19
-au,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion Australia,2299,AUD,t,2026-12-19
-ca,mova-lidax-ultra-3000-awd,MOVA LiDAX Ultra 3000 AWD,MOVA Canada,3999,CAD,t,2026-12-19
-ca,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Canada,3999,CAD,t,2026-12-19
-ca,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Canada,4699,CAD,f,2026-12-19
-ca,mova-lidax-ultra-2000-awd,MOVA LiDAX Ultra 2000 AWD,MOVA Canada,3199,CAD,f,2026-12-19
-ca,segway-navimow-x450,Segway Navimow X450,Segway Navimow Canada,4299,CAD,t,2026-12-19
-ca,segway-navimow-x390,Segway Navimow X390,Segway Navimow Canada,6499,CAD,f,2026-12-19
-ca,mova-lidax-ultra-1000,MOVA LiDAX Ultra 1000,MOVA Canada,1749,CAD,t,2026-12-19
-ca,mova-lidax-ultra-2000,MOVA LiDAX Ultra 2000,MOVA Canada,2449,CAD,f,2026-12-19
-ca,segway-navimow-x4,Segway Navimow X4,Segway Navimow Canada,3599,CAD,t,2026-12-19
-ca,segway-navimow-x350,Segway Navimow X350,Segway Navimow Canada,3999,CAD,f,2026-12-19
-ca,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Segway Navimow Canada,2299,CAD,t,2026-12-19
-ca,segway-navimow-x330,Segway Navimow X330,Segway Navimow Canada,3299,CAD,f,2026-12-19
-uk,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion UK,2099,GBP,f,2026-12-19
-uk,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion UK,2399,GBP,t,2026-12-19
-uk,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion UK,2599,GBP,f,2026-12-19
-uk,lymow-one-plus,Lymow One Plus,Lymow UK,2599,GBP,f,2026-12-19
-uk,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion UK,2699,GBP,f,2026-12-19
-uk,segway-navimow-x450,Segway Navimow X450,Segway Navimow UK,2899,GBP,f,2026-12-19
-uk,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion UK,1499,GBP,t,2026-12-19
-uk,segway-navimow-x350,Segway Navimow X350,Segway Navimow UK,2699,GBP,t,2026-12-19
-uk,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion UK,999,GBP,f,2026-12-19
-uk,gardena-smart-sileno-free-1200,Gardena smart SILENO free 1200,My Tool Shed UK,1166.95,GBP,t,2026-12-19
-uk,ecovacs-goat-o1200,Ecovacs Goat O1200,Ecovacs UK,949,GBP,f,2026-12-19
-uk,mammotion-yuka-mini,Mammotion Yuka Mini,Mammotion UK,1049,GBP,f,2026-12-19
-de,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Deutschland,2249,EUR,t,2026-12-19
-de,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame Deutschland,2299,EUR,f,2026-12-19
-de,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Deutschland,2699,EUR,f,2026-12-19
-de,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion Deutschland,2799,EUR,t,2026-12-19
-de,dreame-roboticmower-a3-awd-pro-5000,Dreame Roboticmower A3 AWD Pro 5000,Dreame Deutschland,2999,EUR,f,2026-12-19
-de,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame Deutschland,1999,EUR,f,2026-12-19
-de,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion Deutschland,2499,EUR,f,2026-12-19
-de,ecovacs-goat-a3000-lidar,Ecovacs Goat A3000 LiDAR,Ecovacs Deutschland,2999,EUR,f,2026-12-19
-de,segway-navimow-x450,Segway Navimow X450,Navimow Deutschland,3199,EUR,f,2026-12-19
-de,segway-navimow-x390,Segway Navimow X390,Navimow Deutschland,4999,EUR,f,2026-12-19
-de,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Deutschland,1499,EUR,t,2026-12-19
-de,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Ecovacs Deutschland,2299,EUR,t,2026-12-19
-nl,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Nederland,2249,EUR,t,2026-12-19
-nl,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame Nederland,2599,EUR,f,2026-12-19
-nl,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Nederland,2699,EUR,f,2026-12-19
-nl,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame Nederland,1999,EUR,f,2026-12-19
-nl,segway-navimow-x450,Segway Navimow X450,Navimow Nederland,3199,EUR,f,2026-12-19
-nl,dreame-roboticmower-a2,Dreame Roboticmower A2,Coolblue BE,756,EUR,t,2026-12-19
-nl,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Nederland,1499,EUR,t,2026-12-19
-nl,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Coolblue,1799,EUR,t,2026-12-19
-nl,segway-navimow-x4,Segway Navimow X4,Navimow Nederland,2799,EUR,f,2026-12-19
-nl,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Navimow Nederland,1099,EUR,f,2026-12-19
-nl,anthbot-genie-3000,Anthbot Genie 3000,Anthbot Nederland,1699,EUR,f,2026-12-19
-nl,anthbot-m9,Anthbot M9,Anthbot Nederland,599,EUR,t,2026-12-19
-fr,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion France,2249,EUR,t,2026-12-19
-fr,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame France,2599,EUR,f,2026-12-19
-fr,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion France,2699,EUR,f,2026-12-19
-fr,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion France,2799,EUR,t,2026-12-19
-fr,dreame-roboticmower-a3-awd-pro-5000,Dreame Roboticmower A3 AWD Pro 5000,Dreame France,2999,EUR,f,2026-12-19
-fr,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame France,1999,EUR,f,2026-12-19
-fr,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion France,2499,EUR,f,2026-12-19
-fr,ecovacs-goat-a3000-lidar,Ecovacs Goat A3000 LiDAR,Ecovacs France,2999,EUR,f,2026-12-19
-fr,segway-navimow-x450,Segway Navimow X450,Navimow France,3199,EUR,f,2026-12-19
-fr,dreame-roboticmower-a2,Dreame Roboticmower A2,Coolblue BE,756,EUR,t,2026-12-19
-fr,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion France,1499,EUR,t,2026-12-19
-fr,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Ecovacs France,2299,EUR,t,2026-12-19
-nz,goko-m6-awd,GOKO M6 AWD,GOKO Australia,4799,NZD,t,2026-12-19
+au,anthbot-m5-lidar,Anthbot M5 LiDAR,Anthbot Australia,1599,AUD,t,2026-12-21
+au,anthbot-m9-pro,Anthbot M9 PRO,Anthbot Australia,2599,AUD,t,2026-12-21
+au,anthbot-n8,Anthbot N8,Anthbot Australia,2899,AUD,t,2026-12-21
+au,ecovacs-goat-a2000-lidar-pro,Ecovacs Goat A2000 LiDAR PRO,Ecovacs Australia,2999,AUD,t,2026-12-21
+au,ecovacs-goat-g1,Ecovacs Goat G1,Ecovacs Australia,2999,AUD,f,2026-12-21
+au,goko-m6-awd,GOKO M6 AWD,GOKO Australia,3999,AUD,t,2026-12-21
+au,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion Australia,4799,AUD,f,2026-12-21
+au,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Australia,4599,AUD,t,2026-12-21
+au,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Australia,5599,AUD,t,2026-12-21
+au,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Australia,3499,AUD,t,2026-12-21
+au,lymow-one-plus,Lymow One Plus,Lymow Australia,5699,AUD,f,2026-12-21
+au,mowrator-s1-4wd,Mowrator S1 4WD,Mowrator Australia,5299,AUD,t,2026-12-21
+au,segway-navimow-h2,Segway Navimow H2,Segway Navimow Australia,3599,AUD,f,2026-12-21
+au,segway-navimow-i105e,Segway Navimow i105E,Segway Navimow Australia,1799,AUD,f,2026-12-21
+au,segway-navimow-i2-awd,Segway Navimow i2 AWD,Segway Navimow Australia,2399,AUD,f,2026-12-21
+au,segway-navimow-x4,Segway Navimow X4,Segway Navimow Australia,5499,AUD,f,2026-12-21
+au,segway-navimow-x450,Segway Navimow X450,Segway Navimow Australia,5999,AUD,f,2026-12-21
+au,mammotion-yuka-mini,Mammotion Yuka Mini,Mammotion Australia,1899,AUD,f,2026-12-21
+au,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion Australia,2299,AUD,t,2026-12-21
+ca,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion Canada,3999,CAD,f,2026-12-04
+ca,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Canada,3999,CAD,t,2026-12-21
+ca,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Canada,4699,CAD,f,2026-12-21
+ca,mova-lidax-pro-800,MOVA LiDAX Pro 800,MOVA Canada,1499,CAD,f,2026-12-21
+ca,mova-lidax-ultra-1000,MOVA LiDAX Ultra 1000,MOVA Canada,1749,CAD,t,2026-12-21
+ca,mova-lidax-ultra-2000,MOVA LiDAX Ultra 2000,MOVA Canada,2449,CAD,f,2026-12-21
+ca,mova-lidax-ultra-2000-awd,MOVA LiDAX Ultra 2000 AWD,MOVA Canada,3199,CAD,f,2026-12-21
+ca,mova-lidax-ultra-3000-awd,MOVA LiDAX Ultra 3000 AWD,MOVA Canada,3999,CAD,t,2026-12-21
+ca,segway-navimow-i110n,Segway Navimow i110N,Segway Navimow Canada,1599,CAD,f,2026-12-21
+ca,segway-navimow-i2-awd,Segway Navimow i2 AWD,Segway Navimow Canada,1499,CAD,t,2026-12-21
+ca,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Segway Navimow Canada,2299,CAD,t,2026-12-21
+ca,segway-navimow-x330,Segway Navimow X330,Segway Navimow Canada,3299,CAD,f,2026-12-21
+ca,segway-navimow-x350,Segway Navimow X350,Segway Navimow Canada,3999,CAD,f,2026-12-21
+ca,segway-navimow-x390,Segway Navimow X390,Segway Navimow Canada,6499,CAD,f,2026-12-21
+ca,segway-navimow-x4,Segway Navimow X4,Segway Navimow Canada,3599,CAD,t,2026-12-21
+ca,segway-navimow-x450,Segway Navimow X450,Segway Navimow Canada,4299,CAD,t,2026-12-21
+ca,yarbo-y40-lawn-mower-pro,Yarbo Y40 Lawn Mower Pro,Yarbo Canada,7099,CAD,t,2026-12-21
+ca,mammotion-yuka-mini,Mammotion Yuka Mini,Mammotion Canada,1079,CAD,f,2026-12-21
+ca,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion Canada,1999,CAD,f,2026-12-21
+de,anthbot-genie-1000,Anthbot Genie 1000,Anthbot Deutschland,1299,EUR,f,2026-12-21
+de,anthbot-genie-3000,Anthbot Genie 3000,Anthbot Deutschland,1699,EUR,f,2026-12-21
+de,anthbot-genie-600e,Anthbot Genie 600e,Anthbot Deutschland,999,EUR,t,2026-12-21
+de,anthbot-m5,Anthbot M5,Anthbot Deutschland,629,EUR,t,2026-12-21
+de,anthbot-m5-pro,Anthbot M5 PRO,Anthbot Deutschland,999,EUR,t,2026-12-21
+de,anthbot-m9,Anthbot M9,Anthbot Deutschland,719,EUR,t,2026-12-21
+de,anthbot-m9-pro,Anthbot M9 PRO,Anthbot Deutschland,1299,EUR,t,2026-12-21
+de,anthbot-n8,Anthbot N8,Anthbot Deutschland,1599,EUR,t,2026-12-21
+de,dreame-roboticmower-a1,Dreame Roboticmower A1,tink AT,1798.95,EUR,t,2026-12-21
+de,dreame-roboticmower-a1,Dreame Roboticmower A1,tink DE,1798.95,EUR,t,2026-12-19
+de,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame Deutschland,1999,EUR,f,2026-12-21
+de,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame Deutschland,2299,EUR,f,2026-12-21
+de,dreame-roboticmower-a3-awd-pro-5000,Dreame Roboticmower A3 AWD Pro 5000,Dreame Deutschland,2999,EUR,f,2026-12-21
+de,eufy-c15,eufy C15,tink AT,949.95,EUR,t,2026-12-21
+de,eufy-c15,eufy C15,eufy Deutschland,899,EUR,t,2026-12-21
+de,eufy-e18,eufy E18,eufy Deutschland,1599,EUR,t,2026-12-21
+de,gardena-smart-sileno-free-1200,Gardena smart SILENO free 1200,tink DE,1279.95,EUR,t,2026-12-21
+de,gardena-smart-sileno-free-1200,Gardena smart SILENO free 1200,tink AT,1259.95,EUR,t,2026-12-21
+de,gardena-smart-sileno-free-800,Gardena smart SILENO free 800,Tiefenthaler Landtechnik,900,EUR,t,2026-12-21
+de,ecovacs-goat-a3000-lidar,Ecovacs Goat A3000 LiDAR,Ecovacs Deutschland,2999,EUR,f,2026-12-21
+de,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Ecovacs Deutschland,2299,EUR,t,2026-12-21
+de,ecovacs-goat-g1,Ecovacs Goat G1,Ecovacs Deutschland,1599,EUR,f,2026-12-21
+de,ecovacs-goat-o1200,Ecovacs Goat O1200,Ecovacs Deutschland,999,EUR,f,2026-12-21
+de,husqvarna-automower-410-iq,Husqvarna Automower 410 iQ,Tiefenthaler Landtechnik,2789.1,EUR,t,2026-12-21
+de,husqvarna-automower-410-iq,Husqvarna Automower 410 iQ,tink DE,2479,EUR,t,2026-12-21
+de,husqvarna-automower-420-iq,Husqvarna Automower 420 iQ,Tiefenthaler Landtechnik,2579.14,EUR,t,2026-12-21
+de,husqvarna-automower-435-iq-awd,Husqvarna Automower 435 iQ AWD,tink AT,3999,EUR,t,2026-12-21
+de,husqvarna-automower-435-iq-awd,Husqvarna Automower 435 iQ AWD,Tiefenthaler Landtechnik,4724.25,EUR,t,2026-12-21
+de,husqvarna-automower-440-iq,Husqvarna Automower 440 iQ,Tiefenthaler Landtechnik,5103.12,EUR,t,2026-12-21
+de,lawnmaster-ocumow-amd18i-800-plus,LawnMaster OcuMow AMD18i-800 Plus,Cleva Deutschland,619.99,EUR,t,2026-12-21
+de,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion Deutschland,2499,EUR,f,2026-12-21
+de,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Deutschland,2249,EUR,t,2026-12-21
+de,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Deutschland,2699,EUR,f,2026-12-21
+de,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion Deutschland,2799,EUR,t,2026-12-21
+de,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Deutschland,1499,EUR,t,2026-12-21
+de,mowrator-s1-4wd,Mowrator S1 4WD,Mowrator Deutschland,4499,EUR,t,2026-12-21
+de,segway-navimow-h2,Segway Navimow H2,tink AT,1489,EUR,t,2026-12-21
+de,segway-navimow-i105e,Segway Navimow i105E,Navimow EU,799,EUR,f,2026-12-21
+de,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Navimow EU,1199,EUR,f,2026-12-21
+de,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Navimow Deutschland,1199,EUR,f,2026-12-21
+de,segway-navimow-x330,Segway Navimow X330,Navimow Deutschland,2999,EUR,f,2026-12-21
+de,segway-navimow-x350,Segway Navimow X350,Navimow Deutschland,3799,EUR,f,2026-12-21
+de,segway-navimow-x390,Segway Navimow X390,Navimow Deutschland,4999,EUR,f,2026-12-21
+de,segway-navimow-x4,Segway Navimow X4,Navimow EU,2799,EUR,f,2026-12-21
+de,segway-navimow-x4,Segway Navimow X4,Navimow Deutschland,2799,EUR,f,2026-12-21
+de,segway-navimow-x450,Segway Navimow X450,Navimow Deutschland,3199,EUR,f,2026-12-21
+de,segway-navimow-x450,Segway Navimow X450,Navimow EU,3199,EUR,f,2026-12-21
+de,roborock-rockneo-q110h,Roborock RockNeo Q110H,tink DE,898.95,EUR,t,2026-12-21
+de,ubhome-m10,UBHOME M10,UBHOME EU,1299,EUR,t,2026-12-21
+de,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion Deutschland,849,EUR,t,2026-12-21
+fr,anthbot-genie-1000,Anthbot Genie 1000,Anthbot France,1299,EUR,f,2026-12-21
+fr,anthbot-genie-3000,Anthbot Genie 3000,Anthbot France,1699,EUR,f,2026-12-21
+fr,anthbot-genie-600e,Anthbot Genie 600e,Anthbot France,999,EUR,t,2026-12-21
+fr,anthbot-m5,Anthbot M5,Anthbot France,629,EUR,t,2026-12-21
+fr,anthbot-m5-pro,Anthbot M5 PRO,Anthbot France,999,EUR,t,2026-12-21
+fr,anthbot-m9,Anthbot M9,Anthbot France,719,EUR,t,2026-12-21
+fr,anthbot-m9-pro,Anthbot M9 PRO,Anthbot France,1299,EUR,t,2026-12-21
+fr,anthbot-n8,Anthbot N8,Anthbot France,1599,EUR,t,2026-12-21
+fr,dreame-roboticmower-a1,Dreame Roboticmower A1,Coolblue BE,697,EUR,t,2026-12-21
+fr,dreame-roboticmower-a2,Dreame Roboticmower A2,Coolblue BE,756,EUR,t,2026-12-21
+fr,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame France,1999,EUR,f,2026-12-21
+fr,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame France,2599,EUR,f,2026-12-21
+fr,dreame-roboticmower-a3-awd-pro-5000,Dreame Roboticmower A3 AWD Pro 5000,Dreame France,2999,EUR,f,2026-12-21
+fr,eufy-c15,eufy C15,Coolblue BE,799,EUR,t,2026-12-21
+fr,eufy-e15,eufy E15,Coolblue BE,899,EUR,t,2026-12-21
+fr,gardena-smart-sileno-free-800,Gardena smart SILENO free 800,Coolblue BE,1129,EUR,t,2026-12-21
+fr,ecovacs-goat-a3000-lidar,Ecovacs Goat A3000 LiDAR,Ecovacs France,2999,EUR,f,2026-12-21
+fr,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Coolblue BE,2149,EUR,t,2026-12-15
+fr,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Ecovacs France,2299,EUR,t,2026-12-21
+fr,ecovacs-goat-g1,Ecovacs Goat G1,Ecovacs France,1599,EUR,f,2026-12-21
+fr,ecovacs-goat-o1200,Ecovacs Goat O1200,Ecovacs France,999,EUR,f,2026-12-21
+fr,lawnmaster-ocumow-amd18i-800-plus,LawnMaster OcuMow AMD18i-800 Plus,Cleva France,619.99,EUR,t,2026-12-21
+fr,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion France,2499,EUR,f,2026-12-21
+fr,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion France,2249,EUR,t,2026-12-21
+fr,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion France,2699,EUR,f,2026-12-21
+fr,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion France,2799,EUR,t,2026-12-21
+fr,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion France,1499,EUR,t,2026-12-21
+fr,mowrator-s1-4wd,Mowrator S1 4WD,Mowrator EU,4499,EUR,t,2026-12-21
+fr,segway-navimow-i2-awd,Segway Navimow i2 AWD,Coolblue BE,899,EUR,f,2026-12-21
+fr,segway-navimow-i2-awd,Segway Navimow i2 AWD,Navimow France,949,EUR,f,2026-12-21
+fr,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Coolblue BE,1599,EUR,f,2026-12-15
+fr,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Navimow France,1199,EUR,f,2026-12-21
+fr,segway-navimow-x4,Segway Navimow X4,Navimow France,2799,EUR,f,2026-12-21
+fr,segway-navimow-x450,Segway Navimow X450,Navimow France,3199,EUR,f,2026-12-21
+fr,ubhome-m10,UBHOME M10,UBHOME EU,1299,EUR,t,2026-12-21
+fr,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion France,849,EUR,t,2026-12-21
+nl,anthbot-genie-1000,Anthbot Genie 1000,Anthbot Nederland,1299,EUR,f,2026-12-21
+nl,anthbot-genie-3000,Anthbot Genie 3000,Anthbot Nederland,1699,EUR,f,2026-12-21
+nl,anthbot-genie-600e,Anthbot Genie 600e,Anthbot Nederland,999,EUR,t,2026-12-21
+nl,anthbot-m5,Anthbot M5,Anthbot Nederland,629,EUR,t,2026-12-21
+nl,anthbot-m5-pro,Anthbot M5 PRO,Anthbot Nederland,999,EUR,t,2026-12-21
+nl,anthbot-m9,Anthbot M9,Anthbot Nederland,719,EUR,t,2026-12-21
+nl,anthbot-m9-pro,Anthbot M9 PRO,Anthbot Nederland,1299,EUR,t,2026-12-21
+nl,anthbot-n8,Anthbot N8,Anthbot Nederland,1599,EUR,t,2026-12-21
+nl,dreame-roboticmower-a1,Dreame Roboticmower A1,Coolblue BE,697,EUR,t,2026-12-21
+nl,dreame-roboticmower-a2,Dreame Roboticmower A2,Coolblue BE,756,EUR,t,2026-12-21
+nl,dreame-a3-awd-2000,Dreame A3 AWD 2000,Dreame Nederland,1999,EUR,f,2026-12-21
+nl,dreame-roboticmower-a3-awd-pro-3500,Dreame Roboticmower A3 AWD Pro 3500,Dreame Nederland,2599,EUR,f,2026-12-21
+nl,eufy-c15,eufy C15,Coolblue BE,799,EUR,t,2026-12-21
+nl,eufy-e15,eufy E15,Coolblue BE,899,EUR,t,2026-12-21
+nl,eufy-e15,eufy E15,Coolblue,879,EUR,t,2026-12-21
+nl,eufy-e18,eufy E18,tink NL,1379.95,EUR,t,2026-12-21
+nl,gardena-smart-sileno-free-1200,Gardena smart SILENO free 1200,tink NL,1449,EUR,t,2026-12-21
+nl,gardena-smart-sileno-free-800,Gardena smart SILENO free 800,Coolblue BE,1129,EUR,t,2026-12-21
+nl,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Coolblue,2149,EUR,t,2026-12-21
+nl,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Coolblue BE,2149,EUR,t,2026-12-15
+nl,ecovacs-goat-a3000-lidar-pro,Ecovacs Goat A3000 LiDAR PRO,Ecovacs Nederland,2299,EUR,t,2026-12-21
+nl,ecovacs-goat-o1200,Ecovacs Goat O1200,Ecovacs Nederland,999,EUR,f,2026-12-21
+nl,husqvarna-automower-410-iq,Husqvarna Automower 410 iQ,tink NL,2699.95,EUR,t,2026-12-21
+nl,husqvarna-automower-435-iq-awd,Husqvarna Automower 435 iQ AWD,tink NL,5498.95,EUR,t,2026-12-21
+nl,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion Nederland,2249,EUR,t,2026-12-21
+nl,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion Nederland,2699,EUR,f,2026-12-21
+nl,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion Nederland,1499,EUR,t,2026-12-21
+nl,mowrator-s1-4wd,Mowrator S1 4WD,Mowrator EU,4499,EUR,t,2026-12-21
+nl,segway-navimow-h2,Segway Navimow H2,tink NL,1949,EUR,t,2026-12-21
+nl,segway-navimow-i2-awd,Segway Navimow i2 AWD,Coolblue,899,EUR,f,2026-12-21
+nl,segway-navimow-i2-awd,Segway Navimow i2 AWD,Coolblue BE,899,EUR,f,2026-12-21
+nl,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Coolblue BE,1599,EUR,f,2026-12-15
+nl,segway-navimow-i2-lidar,Segway Navimow i2 LiDAR,Navimow Nederland,1099,EUR,f,2026-12-21
+nl,segway-navimow-x4,Segway Navimow X4,Navimow Nederland,2799,EUR,f,2026-12-21
+nl,segway-navimow-x450,Segway Navimow X450,Navimow Nederland,3199,EUR,f,2026-12-21
+nl,ubhome-m10,UBHOME M10,UBHOME EU,1299,EUR,t,2026-12-21
+nl,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion Nederland,849,EUR,t,2026-12-21
+nz,goko-m6-awd,GOKO M6 AWD,GOKO Australia,4799,NZD,t,2026-12-21
+uk,bosch-visimow-18v-200,Bosch VISIMOW 18V-200,My Tool Shed UK,449.95,GBP,t,2026-12-21
+uk,eufy-c15,eufy C15,eufy UK,999,GBP,t,2026-12-21
+uk,eufy-e15,eufy E15,eufy UK,1499,GBP,t,2026-12-21
+uk,eufy-e15-gen-2,eufy E15 Gen 2,eufy UK,1499,GBP,t,2026-12-21
+uk,gardena-smart-sileno-free-1200,Gardena smart SILENO free 1200,My Tool Shed UK,1166.95,GBP,t,2026-12-21
+uk,ecovacs-goat-o1200,Ecovacs Goat O1200,Ecovacs UK,949,GBP,f,2026-12-21
+uk,mammotion-luba-2-awd-5000,Mammotion Luba 2 AWD 5000,Mammotion UK,2699,GBP,f,2026-12-21
+uk,mammotion-luba-3-awd,Mammotion Luba 3 AWD,Mammotion UK,2099,GBP,f,2026-12-21
+uk,mammotion-luba-3-awd-5000,Mammotion Luba 3 AWD 5000,Mammotion UK,2599,GBP,f,2026-12-21
+uk,mammotion-luba-4-awd,Mammotion LUBA 4 AWD,Mammotion UK,2399,GBP,t,2026-12-21
+uk,mammotion-luba-mini-2-awd,Mammotion Luba Mini 2 AWD,Mammotion UK,1499,GBP,t,2026-12-21
+uk,lymow-one-plus,Lymow One Plus,Lymow UK,2599,GBP,f,2026-12-21
+uk,segway-navimow-x350,Segway Navimow X350,Segway Navimow UK,2699,GBP,t,2026-12-21
+uk,segway-navimow-x450,Segway Navimow X450,Segway Navimow UK,2899,GBP,f,2026-12-21
+uk,mammotion-yuka-mini,Mammotion Yuka Mini,Mammotion UK,1049,GBP,f,2026-12-21
+uk,mammotion-yuka-mini-2,Mammotion Yuka Mini 2,Mammotion UK,999,GBP,f,2026-12-21
