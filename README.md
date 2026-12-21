@@ -2,7 +2,11 @@
 
 Open, citation-backed dataset of **93 wire-free robot lawn mowers across 23 brands** (RTK-GNSS, 360-degree 3D LiDAR, Tri-Fusion, and AI Vision) with manufacturer-verified lawn coverage (m2), maximum slope ratings (%), cutting width (cm), cutting height range (mm) for grass-type compatibility (Buffalo, Kikuyu, Bermuda, Tall Fescue, Ryegrass), and daily-verified in-stock local dealer pricing across **US (USD), Australia & New Zealand (AUD/NZD), Canada (CAD), UK (GBP), Germany/Austria, Netherlands/Belgium, and France (EUR)**.
 
-Updated: **19 December 2026** (includes 2026-2027 releases: eufy C15, eufy E15 Gen 2, eufy E18, Gardena smart SILENO free 800 & 1200, Dreame A2, Bosch VISIMOW 18V-200, LawnMaster OcuMow AMD18i-800 Plus, Greenworks AiMowbot C30Z, and Husqvarna Automower iQ / NERA).
+Updated: **21 December 2026** (178 live regional dealer rows) (includes 2026-2027 releases: eufy C15, eufy E15 Gen 2, eufy E18, Gardena smart SILENO free 800 & 1200, Dreame A2, Bosch VISIMOW 18V-200, LawnMaster OcuMow AMD18i-800 Plus, Greenworks AiMowbot C30Z, and Husqvarna Automower iQ / NERA).
+
+## Canada Boxing Day & 4-Season Yard Robots (Dec 2026 - 2027, CAD)
+- **[Canada Boxing Day 2026-2027 Guide (`CANADA-BOXING-DAY-2026-2027.md`)](./CANADA-BOXING-DAY-2026-2027.md)**: live CAD store pricing across Yarbo Canada ($7,099 CAD, $1,200 off), MOVA Canada ($1,749-$3,999 CAD), and Mammotion Canada ($3,999 CAD).
+- Live Canadian boards: [Canada Boxing Day Deals (CAD)](https://bestrobotmower.co/ca/boxing-day-deals?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [Best Robot Mower Canada 2027](https://bestrobotmower.co/ca/best-robot-mower-canada-2027?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [Steep-Slope & Acreage Canada](https://bestrobotmower.co/ca/steep-slope-acreage-canada?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [All 18 Canada CAD Models](https://bestrobotmower.co/ca?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026)
 
 ## Peak-Summer Australia & New Zealand (Dec 2026 - Feb 2027, AUD / NZD)
 - **[Australia & New Zealand Summer 2026-2027 Guide (`AUSTRALIA-NZ-SUMMER-2026-2027.md`)](./AUSTRALIA-NZ-SUMMER-2026-2027.md)**: live AUD/NZD store prices (GOKO M6 AWD with verified NZ delivery, Mammotion Yuka Mini 2, Luba Mini 2 AWD, Luba 3 AWD, Luba 3 AWD 5000), Sir Walter Buffalo & Kikuyu cut heights, and AU/NZ shipping checks.
