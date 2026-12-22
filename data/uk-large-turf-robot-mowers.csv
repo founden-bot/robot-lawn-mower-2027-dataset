@@ -1,0 +1,37 @@
+brand,model,kind,area_m2,area_in,cut_width_cm,cut_min_mm,cut_max_mm,slope_pct,weight_kg,kwh_year,uk_price_gbp_before_vat,uk_price_gbp_with_vat,price_from,list_price_eur_before_vat,spec_from,read_on
+Husqvarna,"CEORA 546 EPOS, RZ 43M deck",mower,50000,48 h,68,20,70,20,74,,25747.50,30897.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,"CEORA 546 EPOS, RZ 43L low deck",mower,48000,48 h,68,10,60,20,75,,26080.83,31297.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,"CEORA 544 EPOS, RZ 43M deck",mower,40000,48 h,68,20,70,20,72,,21414.17,25697.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,"CEORA 544 EPOS, RZ 43L low deck",mower,38000,48 h,68,10,60,20,73,,21747.50,26097.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 580 EPOS,mower,16000,48 h,26,20,60,45,17.6,,5832.50,6999.00,Ron Smith & Co,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 580L EPOS,mower,16000,48 h,26,10,50,45,18.4,,6832.50,8199.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 560 EPOS,mower,12000,48 h,26,20,60,50,17.3,,4832.50,5799.00,Ron Smith & Co,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 550 EPOS,mower,10000,48 h,24,20,60,45,13.8,,3239.17,3887.00,Ron Smith & Co,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 540 EPOS,mower,8000,48 h,26,20,60,50,16.7,,4165.83,4999.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 535 AWD EPOS,mower,6000,48 h,22,30,70,70,18.1,,4165.83,4999.00,Husqvarna,,husqvarna.com/uk,2026-12-22
+Kress,KR238EF sports field,mower,88000,48 h,62,10,100,40,91,,28747.50,34497.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR238EG golf,mower,88000,48 h,62,10,100,40,99,,30580.00,36696.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR237E,mower,28000,48 h,35,10,60,40,22.4,,10165.83,12199.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR235E,mower,28000,48 h,35,10,60,40,23,,9415.83,11299.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR236E,mower,24000,48 h,35,30,60,40,21.5,,7249.17,8699.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR234E,mower,16000,48 h,35,20,50,40,23,,3274.50,3929.40,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR233E,mower,12000,48 h,35,30,60,40,20,,2824.50,3389.40,Kress,,kress.com/en-gb,2026-12-22
+Kress,KR230E,mower,8000,48 h,22,30,60,40,14.4,,2174.50,2609.40,Kress,,kress.com/en-gb,2026-12-22
+Kress,Voyager KR804E,mower,76000,one charge,152,30,140,47,,,70000.00,84000.00,Kress,,kress.com/en-gb,2026-12-22
+Kress,Voyager KR800E,mower,28000,one charge,102,40,125,40,,,43500.00,52200.00,Kress,,kress.com/en-gb,2026-12-22
+Segway Navimow,Terranox CM240M1,mower,24000,72 h,43,20,95,84,29.95,,5165.83,6199.00,Ron Smith & Co,,uk.navimow.com,2026-12-22
+Segway Navimow,Terranox CM120M1,mower,12000,40 h,43,20,95,84,29.6,,4165.83,4999.00,Ron Smith & Co,,uk.navimow.com,2026-12-22
+STIGA,APX Pro,mower,27000,,110,20,95,,,,19999.17,23999.00,STIGA,,stiga.com/uk,2026-12-22
+ECHO Robotics,TM-2050,mower,75000,,103.3,,,45,71.9,830,,,,22015,echorobotics.com/en-gb,2026-12-22
+ECHO Robotics,TM-1050,mower,45000,,63.3,,,35,52.9,580,,,,14045,echorobotics.com/en-gb,2026-12-22
+ECHO Robotics,TM-850S,mower,30000,,42,,,30,,400,,,,6820,echorobotics.com/en-gb,2026-12-22
+ECHO Robotics,RP-1250 ball picker,picker,45000,,95.6,,,30,85,620,,,,22990,echorobotics.com/en-gb,2026-12-22
+Belrobotics,BM-2050,mower,75000,,103.3,,,45,71.9,830,,,,22015,belrobotics.com/en-gb,2026-12-22
+Belrobotics,BM-1050,mower,45000,,63.3,,,35,52.9,580,,,,14045,belrobotics.com/en-gb,2026-12-22
+Belrobotics,BM-850,mower,30000,,42,,,30,25,400,,,,6820,belrobotics.com/en-gb,2026-12-22
+Belrobotics,BP-1250 ball picker,picker,45000,,95.6,,,30,85,620,,,,22990,belrobotics.com/en-gb,2026-12-22
+Toro,Turf Pro 500,mower,75000,,103.3,,,30,71,,,,,,toro.com/en-gb,2026-12-22
+Toro,Turf Pro 500SL,mower,75000,,103.3,,,45,72,,,,,,toro.com/en-gb,2026-12-22
+Toro,Range Pro 100 ball picker,picker,45000,,95.6,,,30,85,,,,,,toro.com/en-gb,2026-12-22
+Ambrogio,4.50 Pro,mower,80000,,84,25,60,,,,,,,,ambrogiorobot.com/en-gb,2026-12-22
+Ambrogio,4.50 Pro 4WD,mower,80000,,84,,,60,,,,,,,ambrogiorobot.com/en-gb,2026-12-22
