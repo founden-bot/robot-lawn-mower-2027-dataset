@@ -4,6 +4,11 @@ Open, citation-backed dataset of **93 wire-free robot lawn mowers across 23 bran
 
 Updated: **21 December 2026** (178 live regional dealer rows) (includes 2026-2027 releases: eufy C15, eufy E15 Gen 2, eufy E18, Gardena smart SILENO free 800 & 1200, Dreame A2, Bosch VISIMOW 18V-200, LawnMaster OcuMow AMD18i-800 Plus, Greenworks AiMowbot C30Z, and Husqvarna Automower iQ / NERA).
 
+## UK sports pitches, golf courses, schools and parks (Dec 2026, GBP before VAT)
+- **[UK large-turf guide (`UK-SPORTS-TURF-2027.md`)](./UK-SPORTS-TURF-2027.md)**: robot mowers that each keep about half a hectare to almost nine, with the maker's area, cut, slope and published UK price, the dealers who service them, and the grants that pay towards one.
+- **[CSV (`data/uk-large-turf-robot-mowers.csv`)](./data/uk-large-turf-robot-mowers.csv)**
+- Work out your own ground: [machines, purchase, lease and running cost](https://bestrobotmower.co/uk/commercial-robot-mowers?utm_source=github&utm_medium=readme&utm_campaign=uk-large-turf) | [grants](https://bestrobotmower.co/uk/commercial-robot-mowers/grants?utm_source=github&utm_medium=readme&utm_campaign=uk-large-turf)
+
 ## Canada Boxing Day & 4-Season Yard Robots (Dec 2026 - 2027, CAD)
 - **[Canada Boxing Day 2026-2027 Guide (`CANADA-BOXING-DAY-2026-2027.md`)](./CANADA-BOXING-DAY-2026-2027.md)**: live CAD store pricing across Yarbo Canada ($7,099 CAD, $1,200 off), MOVA Canada ($1,749-$3,999 CAD), and Mammotion Canada ($3,999 CAD).
 - Live Canadian boards: [Canada Boxing Day Deals (CAD)](https://bestrobotmower.co/ca/boxing-day-deals?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [Best Robot Mower Canada 2027](https://bestrobotmower.co/ca/best-robot-mower-canada-2027?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [Steep-Slope & Acreage Canada](https://bestrobotmower.co/ca/steep-slope-acreage-canada?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026) | [All 18 Canada CAD Models](https://bestrobotmower.co/ca?utm_source=github&utm_medium=readme&utm_campaign=canada-boxing-day-2026)
