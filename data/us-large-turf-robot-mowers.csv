@@ -1,0 +1,17 @@
+brand,model,area_acres,area_in,area_acres_mown_daily,cut_min_in,cut_max_in,slope_pct,kwh_year,us_price_usd,charging_station_usd,site_base_usd,price_from,price_note,spec_from,read_on
+Husqvarna,CEORA 546 EPOS,12,48 h,6,0.8,2.8,20,1560,32829.94,,899.99,Husqvarna,With deck and charging station,husqvarna.com/us,2026-12-22
+Husqvarna,Automower 580L EPOS,4,48 h,2,0.4,2,45,840,,,899.99,,,husqvarna.com/us,2026-12-22
+Husqvarna,Automower 580 EPOS,4,48 h,2,0.8,2.4,45,840,8599.99,,899.99,Mowtion Control,,husqvarna.com/us,2026-12-22
+Husqvarna,Automower 560 EPOS,3,48 h,1.5,0.8,2.4,50,684,6599.99,,899.99,Show-Me Mowers,,husqvarna.com/us,2026-12-22
+Husqvarna,Automower 550 EPOS,2.47,48 h,,0.79,2.36,45,288,4299.99,,899.99,Show-Me Mowers,,husqvarna.com/uk,2026-12-22
+Husqvarna,Automower 535 AWD EPOS,1.5,48 h,0.75,1.2,2.8,70,300,4999.99,,899.99,Show-Me Mowers,,husqvarna.com/us,2026-12-22
+Kress,KR238G,20,48 h,,0.4,3.94,40,,43999.99,,,Kress,,kress.com/en-us,2026-12-22
+Kress,KR237,10.5,72 h,,0.39,2.36,40,,14999.99,,,Show-Me Mowers,,kress.com/en-us,2026-12-22
+Kress,KR236S,9,72 h,,1.18,3.54,40,,14299.99,,,Kress,,kress.com/en-us,2026-12-22
+Kress,KR236,9,72 h,,1.18,3.54,40,,6899.99,,,Kress,,kress.com/en-us,2026-12-22
+Kress,KR233,4.5,72 h,,1.18,3.54,40,,4249.99,,,Kress,,kress.com/en-us,2026-12-22
+ECHO Robotics,TM-2050,15,,,0.75,4,30,830,28434.00,2750,2162,Show-Me Mowers,With charging station,echo-usa.com,2026-12-22
+ECHO Robotics,TM-1050,10,,,0.75,4,35,580,18646.00,2750,2162,Show-Me Mowers,With charging station,echo-usa.com,2026-12-22
+Segway Navimow,Terranox CM240M1,6,72 h,,0.75,4,84,,6999.00,,,Show-Me Mowers,,navimow.com,2026-12-22
+Segway Navimow,Terranox CM120M1,3,40 h,,0.75,4,,,5499.00,,,Show-Me Mowers,,navimow.com,2026-12-22
+Toro,Turf Pro 500,18.5,,,0.75,3.9,30,,,,,,,toro.com,2026-12-22
