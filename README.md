@@ -4,6 +4,12 @@ Open, citation-backed dataset of **93 wire-free robot lawn mowers across 23 bran
 
 Updated: **21 December 2026** (178 live regional dealer rows) (includes 2026-2027 releases: eufy C15, eufy E15 Gen 2, eufy E18, Gardena smart SILENO free 800 & 1200, Dreame A2, Bosch VISIMOW 18V-200, LawnMaster OcuMow AMD18i-800 Plus, Greenworks AiMowbot C30Z, and Husqvarna Automower iQ / NERA).
 
+## Check your own ground by address (free, no account)
+- **[Measure my lawn](https://bestrobotmower.co/measure-my-lawn?utm_source=github&utm_medium=readme&utm_campaign=address-tools)**: outline the grass on an aerial photo and read its size, its steepest slope from public laser surveys, and the mowers rated for both. United States, Canada, UK, Australia, New Zealand, Netherlands, France, Austria, Switzerland and parts of Germany and Belgium.
+- **[Will a robot clear my driveway?](https://bestrobotmower.co/robot-snow-blowers?utm_source=github&utm_medium=readme&utm_campaign=address-tools)**: driveway size and slope, normal snowfall there, and hours per storm for a snow robot (US; [Canada](https://bestrobotmower.co/ca/robot-snow-blowers?utm_source=github&utm_medium=readme&utm_campaign=address-tools)).
+- **[New robot mowers for 2027](https://bestrobotmower.co/new-robot-mowers-2027?utm_source=github&utm_medium=readme&utm_campaign=address-tools)**: which announced models can be sold in the United States under the FCC rule, and the closest one in stock now.
+- **[Remote control mowers for steep hills](https://bestrobotmower.co/remote-control-lawn-mowers?utm_source=github&utm_medium=readme&utm_campaign=address-tools)**: slope ratings and prices in one table, with a hill checker.
+
 ## UK sports pitches, golf courses, schools and parks (Dec 2026, GBP before VAT)
 - **[UK large-turf guide (`UK-SPORTS-TURF-2027.md`)](./UK-SPORTS-TURF-2027.md)**: robot mowers that each keep about half a hectare to almost nine, with the maker's area, cut, slope and published UK price, the dealers who service them, and the grants that pay towards one.
 - **[CSV (`data/uk-large-turf-robot-mowers.csv`)](./data/uk-large-turf-robot-mowers.csv)**
