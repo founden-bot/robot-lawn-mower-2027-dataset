@@ -1,8 +1,21 @@
-# 2026-2027 Wire-Free RTK vs 3D LiDAR Robot Mower Tree-Canopy & Lawn-Size Benchmark
+# RTK or LiDAR for a lawn with trees?
 
-Compiled by [BestRobotMower.co](https://bestrobotmower.co/wire-free?utm_source=github-rtk-lidar) on December 13, 2026 (CC BY 4.0).
+Stand in the narrowest passage between two parts of the lawn. Check how much sky the mower will see there and what will stay in place around it.
 
-## Navigation Comparison Across 80 Wire-Free Models
-- **Pure 3D LiDAR (Zero Antenna, Heavy Tree Shade)**: Anthbot M5 LiDAR (from A$1,599 AU), Ecovacs GOAT A2000 LiDAR Pro, Dreame A2 / A3 AWD Pro.
-- **Tri-Fusion 3D LiDAR + RTK + Vision**: Mammotion Luba 3 AWD (A$4,899 AU, 80% slope) & Luba 3 AWD 5000 (A$5,599 AU).
-- **Live Tools & Global Pricing**: [Heavy Tree Canopy Guide](https://bestrobotmower.co/yards/heavy-tree-canopy-zero-gps?utm_source=github-rtk-lidar) | [RTK vs LiDAR vs Wire 5-Year Calculator](https://bestrobotmower.co/tools/rtk-vs-lidar-vs-wire-calculator?utm_source=github-rtk-lidar) | [All 80 Models Ranked](https://bestrobotmower.co/prices?utm_source=github-rtk-lidar) | [CSV Data](./data/rtk-vs-lidar-canopy-2027.csv)
+**RTK** uses satellite signals and corrections to locate the mower. A wall and overhanging trees can block or reflect those signals. Check how the model navigates a passage when it loses its fix. A network correction service can remove the need for a base station in your garden. The mower still needs a view of satellites.
+
+**LiDAR** measures distances with laser light. A fence, trunk or wall can give it a stable feature to map. On a wide open area, check whether the mower also uses a camera or satellite positioning to find its way.
+
+## Same lawn, different prices
+
+On 2026-12-28, GOKO M6 AWD at A$3,999 and Mammotion Luba 3 AWD at A$4,599 met the Australian example of 2,100 m², a 75% bank and an A$4,800 budget. The M6 uses RTK and cameras. The Luba 3 adds LiDAR. The Australian Yuka Mini 2 and Luba Mini 2 AWD use LiDAR and cameras. Both fall short of that area rating.
+
+[Change the lawn in Australia](https://bestrobotmower.co/au/summer-deals?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27au) · [Compare in New Zealand dollars](https://bestrobotmower.co/nz/best-robot-mower-new-zealand-2027?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz)
+
+## Which 2027 models can I order?
+
+The LUBA 4 AWD uses LiDAR, network RTK and cameras. The 3000F is open for preorder in the UK, Germany, France and the Netherlands. A European preorder is separate from a US launch. [Compare announced models with in-stock US options](https://bestrobotmower.co/new-robot-mowers-2027?utm_source=github&utm_medium=dataset&utm_campaign=ces27).
+
+[US price medians and method](BENCHMARK-2027-RTK-VS-LIDAR.md) · [Download the comparison](data/rtk-vs-lidar-canopy-2027.csv)
+
+BestRobotMower.co · CC BY 4.0

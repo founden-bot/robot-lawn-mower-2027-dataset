@@ -1,34 +1,46 @@
-# Australia & New Zealand Summer 2026-2027 Wire-Free Robot Lawn Mower Benchmark (AUD incl. GST)
+# A summer mower shortlist for Australia and New Zealand
 
-Daily-tracked, source-cited robot lawn mower specifications, slope ratings, Buffalo/Kikuyu cutting-height compatibility, and live Australian store prices (in AUD including GST) for peak Southern Hemisphere summer (December 2026 - February 2027).
+## Which RTK mowers fit a 2,100 m² lawn with a 75% bank and a budget of 4,800?
 
-Full interactive boards & daily store checks:
-- **Australia Live AUD Board:** https://bestrobotmower.co/au?utm_source=github-anz-guide
-- **New Zealand Summer Guide & ANZ Stock:** https://bestrobotmower.co/nz?utm_source=github-anz-guide
-- **Australian Summer & Boxing Day Deals:** https://bestrobotmower.co/au/summer-deals?utm_source=github-anz-guide
-- **Kikuyu & Sir Walter Buffalo Grass Guide:** https://bestrobotmower.co/au/kikuyu-buffalo-grass-robot-mowers?utm_source=github-anz-guide
-- **Steep-Slope AWD Mowers (Australia & NZ):** https://bestrobotmower.co/au/steep-slope-awd-robot-mowers?utm_source=github-anz-guide
+For [Australia](https://bestrobotmower.co/au/summer-deals?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27au) the matches were GOKO M6 AWD at A$3,999 and Mammotion Luba 3 AWD at A$4,599.
 
-## Verified Live Australian Store Prices (Read 12 Dec 2026, AUD incl. GST)
+For [New Zealand](https://bestrobotmower.co/nz/best-robot-mower-new-zealand-2027?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) the match was GOKO M6 AWD at NZ$4,799. This one ships from Australia. Check freight, import charges, local support and the return address. Raising the budget adds the [New Zealand X430](https://bestrobotmower.co/nz?model=segway-navimow-x4&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz), rated for 3,000 m² there.
 
-| Model | Live AUD Price | Store | Rated Area | Max Slope | Navigation | Best Fit for AU / NZ Lawns |
-|---|---:|---|---:|---:|---|---|
-| **GOKO M6 AWD** | A$3,999 | GOKO Australia | 10,000 m² (2.5 ac) | 90% (42°) | RTK + Vision | Steepest Aussie/Kiwi blocks & acreage, 42 cm dual deck, 25-100 mm cut height for thick Buffalo & Kikuyu |
-| **Mammotion Yuka Mini 2** | A$2,299 | Mammotion Australia | 1,000 m² (0.25 ac) | 45% | Vision + RTK | Suburban AU/NZ quarter-acre blocks, wire-free setup |
-| **Mammotion Luba Mini 2 AWD** | A$3,499 | Mammotion Australia | 1,500 m² (0.37 ac) | 80% | Vision + RTK AWD | Sloped suburban blocks & dense Sir Walter Buffalo / Kikuyu runners |
-| **Mammotion Luba 3 AWD** | A$4,899 | Mammotion Australia | 3,000 m² (0.74 ac) | 80% | LiDAR + RTK + Vision AWD | Shaded eucalyptus/native-tree yards + steep blocks |
-| **Mammotion Luba 3 AWD 5000** | A$5,599 | Mammotion Australia | 5,000 m² (1.2 ac) | 80% | LiDAR + RTK + Vision AWD | Large semi-rural & lifestyle blocks (AU & NZ) |
-| **Anthbot M5 LiDAR** | from A$1,599 | Australian retail / eBay AU | 500 m² | 45% | 3D LiDAR | Shaded compact city courtyards & narrow side passages without clear-sky RTK lock |
+Those links restore the example in the comparison. Replace the measurements with your own. A 75% grade is 75 cm of rise over 1 m horizontally. Check the manual for the limit near an edge, where the mower has to brake and turn.
 
-## Key Buying Checks for Australian & New Zealand Lawns
+On 2026-12-28, stores listed these 17 automatic mowers in stock. The figures are local asking prices before codes and delivery. Use the model links for current stock. Area and slope are manufacturer ratings. A lawn may take several charges to finish.
 
-1. **Thick Buffalo & Kikuyu turf:** Look for >=60-70 mm maximum cutting height (up to 100 mm on GOKO M6 AWD) and dual-disc or high-torque AWD drive. Set frequent maintenance cuts (every 1-2 days) during December-February peak growth so runners never choke the deck.
-2. **Eucalyptus & native tree canopy:** Standard RTK-only mowers can lose satellite lock under dense gums or tight brick side passages. Models combining **3D LiDAR + Vision + RTK** (such as Mammotion Luba 3 AWD or Anthbot M5 LiDAR) maintain navigation under shade.
-3. **Steep NZ & coastal Australian blocks:** 2WD mowers rated to 35-45% slip on damp Kikuyu or ryegrass hills. True AWD units rated to **80-90% slope** (Mammotion Luba Mini 2 / Luba 3 AWD, GOKO M6 AWD) handle terraced and hillside sections reliably.
-4. **New Zealand shipping & power:** AU-spec mowers use the same 230V Type I (AS/NZS 3112) plug as New Zealand; confirm NZ shipping and GST treatment at checkout on https://bestrobotmower.co/nz?utm_source=github-anz-guide.
+## Australia
 
-## Interactive Tools & Open API (CC BY 4.0)
-- Grass-Type & Blade-Height Advisor (Sir Walter Buffalo, Kikuyu, Ryegrass): https://bestrobotmower.co/tools/grass-type-blade-height-advisor?utm_source=github-anz-guide
-- 30-Second AU/NZ Yard, Slope & Grass Matcher: https://bestrobotmower.co/matcher?utm_source=github-anz-guide
-- Machine-readable JSON dataset: https://bestrobotmower.co/api/dataset/mowers.json
-- Remote MCP server: https://bestrobotmower.co/api/mcp
+| Model and store page | Price | Rated area | Max slope | Navigation |
+|---|---:|---:|---:|---|
+| [Anthbot M5 LiDAR](https://bestrobotmower.co/au/anthbot-m5-lidar?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$1,599 | 500 m² | 45% | LiDAR + Vision |
+| [Mammotion Yuka Mini 2](https://bestrobotmower.co/au/mammotion-yuka-mini-2?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$2,299 | 1,000 m² | 45% | LiDAR + Vision |
+| [Anthbot M9 PRO](https://bestrobotmower.co/au/anthbot-m9-pro?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$2,599 | 1,000 m² | 45% | LiDAR + RTK + Vision |
+| [Anthbot N8](https://bestrobotmower.co/au/anthbot-n8?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$2,899 | 1,500 m² | 45% | RTK + Vision |
+| [Ecovacs Goat A2000 LiDAR PRO](https://bestrobotmower.co/au/ecovacs-goat-a2000-lidar-pro?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$2,999 | 2,023 m² | 50% | LiDAR + Vision |
+| [Mammotion Luba Mini 2 AWD](https://bestrobotmower.co/au/mammotion-luba-mini-2-awd?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$3,499 | 1,500 m² | 80% | LiDAR + Vision |
+| [GOKO M6 AWD](https://bestrobotmower.co/au/goko-m6-awd?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$3,999 | 10,000 m² | 90% | RTK + Vision |
+| [Mammotion Luba 3 AWD](https://bestrobotmower.co/au/mammotion-luba-3-awd?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$4,599 | 3,000 m² | 80% | LiDAR + RTK + Vision |
+| [Mammotion Luba 3 AWD 5000](https://bestrobotmower.co/au/mammotion-luba-3-awd-5000?utm_source=github&utm_medium=dataset&utm_campaign=summer27au) | A$5,599 | 5,000 m² | 80% | LiDAR + RTK + Vision |
+
+## New Zealand
+
+| Model and store page | Price | Rated area | Max slope | Navigation |
+|---|---:|---:|---:|---|
+| [Anthbot Genie 600e](https://bestrobotmower.co/nz?model=anthbot-genie-600e&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$1,999 | 600 m² | 45% | RTK + Vision |
+| [Segway Navimow i105A](https://bestrobotmower.co/nz?model=segway-navimow-i105e&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$2,199 | 500 m² | 30% | RTK GNSS |
+| [Segway Navimow i206 AWD](https://bestrobotmower.co/nz?model=segway-navimow-i2-awd&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$2,899 | 600 m² | 45% | RTK + Vision |
+| [Anthbot Genie 3000](https://bestrobotmower.co/nz?model=anthbot-genie-3000&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$2,999 | 3,000 m² | 45% | RTK + Vision |
+| [GOKO M6 AWD](https://bestrobotmower.co/nz?model=goko-m6-awd&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$4,799 | 10,000 m² | 90% | RTK + Vision |
+| [Segway Navimow X430](https://bestrobotmower.co/nz?model=segway-navimow-x4&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$6,999 | 3,000 m² | 84% | RTK + Vision |
+| [Segway Navimow X390](https://bestrobotmower.co/nz?model=segway-navimow-x390&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$7,999 | 10,000 m² | 50% | RTK + Vision |
+| [Segway Navimow X450 with Garage X](https://bestrobotmower.co/nz?model=segway-navimow-x450&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) | NZ$8,499 | 5,000 m² | 84% | RTK + Vision |
+
+## How to read the file
+
+`market` identifies where the buyer lives. `currency` and `price_local` keep Australian and New Zealand dollars separate. These replace the old Australia-only price field. The model slug can appear in both markets, so use market and slug together. Each row represents one store offer for a distinct model in that market.
+
+[Cutting heights for Australian lawns](AU-BUFFALO-KIKUYU-2027.md) · [Banks and narrow sections in New Zealand](NZ-STEEP-SECTIONS-2027.md) · [RTK and LiDAR on the same mower](RTK-VS-LIDAR-2027.md)
+
+[Download the CSV](data/au-nz-summer-2026-27-prices.csv) · [Live mower data](https://bestrobotmower.co/dataset) · BestRobotMower.co · CC BY 4.0

@@ -1,28 +1,22 @@
-# 2027 Wire-Free Robot Lawn Mower Benchmark: RTK-GNSS vs 3D LiDAR vs AI Vision (79 Models)
+# How US robot mower prices compare by navigation
 
-**Source:** BestRobotMower.co Open Dataset (CC BY 4.0) | [Interactive 30-Second Lawn Matcher](https://bestrobotmower.co/matcher) | [3-Year ROI Calculator](https://bestrobotmower.co/roi-calculator) | [Live MCP Server](https://bestrobotmower.co/api/mcp)
+On 2026-12-28, 51 automatic models had both a live US price and a positive stock reading. Each model counts once. The figures below are the middle values after sorting each column, averaging the two middle values for an even count. Blank values drop out of that column. Displayed medians are rounded to the nearest whole unit.
 
-Every wire-free robot mower tracked daily in our 79-model 2026-2027 catalog eliminates buried perimeter wire, yet real-world reliability depends on navigation architecture. Below is our quantitative benchmark computed directly from manufacturer spec sheets and live December 2026 store price feeds.
+| Navigation | Models | Median US price | Median area (m²) | Median slope (%) |
+|---|---:|---:|---:|---:|
+| RTK without LiDAR | 36 | $2,199 | 2,212 | 50 |
+| LiDAR without RTK | 7 | $1,599 | 1,497 | 45 |
+| RTK and LiDAR | 6 | $1,999 | 1,518 | 45 |
+| Vision or beacon with vision | 2 | $1,400 | 800 | 37 |
 
-## Summary Benchmark by Navigation Architecture
+An RTK model can also use cameras. A model with both RTK and LiDAR appears only in the combined group. Differences in deck size, area and drive affect the price too. These are specifications and advertised prices. We did not run a canopy trial.
 
-| Navigation Class | Models Tracked | Median Rated Area | Median Max Slope | Median Live US Price | Best Use Case |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **3D LiDAR & Tri-Fusion (LiDAR+RTK)** | 28 | 2000 m2 | 50% | $1699 | Heavy tree canopy, gum trees, narrow brick side alleys, zero RTK pole |
-| **RTK-GNSS (+ Vision Assist)** | 47 | 2000 m2 | 50% | $2099 | Open-sky 1/2 to 2.5 acre estates with clear horizon |
-| **Pure AI Camera Vision** | 4 | 1000 m2 | 32% | $1800 | Flat suburban yards with sharp high-contrast borders |
+[Download the rows behind the table](data/rtk-vs-lidar-canopy-2027.csv) · [Open the full catalog](data/mowers-2027.json)
 
-## Key 2027 Engineering Findings
+## Check a 2027 announcement against a model you can buy
 
-1. **3D LiDAR has crossed into sub-$1,500 suburban pricing:** Models like [MOVA LiDAX Pro 800](https://bestrobotmower.co/mowers/mova-lidax-pro-800), [MOVA LiDAX Ultra 1000](https://bestrobotmower.co/mowers/mova-lidax-ultra-1000), [Anthbot M5 LiDAR](https://bestrobotmower.co/mowers/anthbot-m5-lidar) (A$1,599 in Australia), and [Ecovacs GOAT O1000 LiDAR PRO](https://bestrobotmower.co/mowers/ecovacs-goat-o1000-lidar-pro) remove external RTK antenna poles completely.
-2. **Tri-Fusion (360 LiDAR + NetRTK + AI Vision) leads steep shaded slopes:** Flagships like [Mammotion LUBA 3 AWD](https://bestrobotmower.co/mowers/mammotion-luba-3-awd) and [LUBA mini 2 AWD](https://bestrobotmower.co/mowers/mammotion-luba-mini-2-awd) hold 80% (38.6 deg) AWD traction while handing off seamlessly from RTK to LiDAR beneath dense canopy.
-3. **3-Year Payback vs Weekly Lawn Crews:** At $75/week over an 8-month season ($2,598/yr, $7,794 over 3 years), a $1,100 to $1,700 wire-free mower pays back in 4 to 7 mowing months and saves $5,500+ over 3 years. Run exact yard math on our [3-Year ROI Calculator](https://bestrobotmower.co/roi-calculator).
+The [2027 release comparison](https://bestrobotmower.co/new-robot-mowers-2027?utm_source=github&utm_medium=dataset&utm_campaign=ces27) separates US availability from European preorders. The LUBA 4 AWD 3000F is the 3,000 m² model. Its larger siblings account for the 12,000 m² maximum on the series page. Pricing a 3,000 m² unit as a 12,000 m² one would understate the cost per square metre by a factor of four.
 
-## Regional Live Boards & Machine-Readable Access
+[How to choose for tree cover](RTK-VS-LIDAR-2027.md) · [Australia and New Zealand in local currency](AUSTRALIA-NZ-SUMMER-2026-2027.md)
 
-- **Australia Peak Summer (AUD):** https://bestrobotmower.co/au
-- **New Zealand Peak Summer (ANZ):** https://bestrobotmower.co/nz
-- **Canada (CAD):** https://bestrobotmower.co/ca
-- **UK (GBP):** https://bestrobotmower.co/uk
-- **Live JSON/CSV:** https://bestrobotmower.co/api/dataset/mowers.json | https://bestrobotmower.co/api/dataset/mowers.csv
-- **Remote MCP Server:** https://bestrobotmower.co/api/mcp
+BestRobotMower.co · CC BY 4.0
