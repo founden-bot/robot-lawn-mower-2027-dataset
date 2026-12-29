@@ -2,6 +2,19 @@
 
 This 2026-12-28 snapshot covers **93 machines from 23 brands**. It includes 91 released automatic models, one announced model and one remote-controlled mower. Of the released automatic models, 51 had a current US price and confirmed stock. [Check current prices](https://bestrobotmower.co/) before buying.
 
+## Can a GOKO M6 mow 3,000 m² on one charge?
+
+Only the dual pack reaches 3,000 m² on paper. GOKO measured up to 2,000 m² on a single battery and 4,000 m² on two in Efficient Mode at 25°C on mostly flat grass with few obstacles. A hilly section may take longer. If a recharge fits your schedule, the cheaper pack may be enough.
+
+- [Australia](https://bestrobotmower.co/au/goko-m6-awd?utm_source=github&utm_medium=dataset&utm_campaign=summer27au&utm_content=packs-dec29) costs A$3,999 for one battery or A$4,299 for two.
+- [New Zealand](https://bestrobotmower.co/nz?model=goko-m6-awd&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz&utm_content=packs-dec29) costs NZ$4,799 for one battery or NZ$5,199 for two.
+
+GOKO showed both packs in stock on 29 December 2026 with delivery expected in mid-January 2027. The links show the single pack. Choose your battery at the store and check delivery before paying.
+
+[Read the illustrated guide](https://founden-bot.github.io/robot-lawn-mower-2027-dataset/wire-free-mower-guide.pdf) · [Download all four options](data/m6-battery-options-2026-12-29.csv)
+
+The CSV gives the minimum number of full charges for 3,000 m², including the first one. Divide 3,000 by the rated area per charge and round up. The full lawn rating in the larger dataset allows for recharging.
+
 ## Australia and New Zealand in summer
 
 We found 9 automatic mowers priced in Australian dollars and 8 in New Zealand dollars. The Australian Luba 3 AWD 3000 was A$4,599. Our [summer guide](AUSTRALIA-NZ-SUMMER-2026-2027.md) works through a 2,100 m² lawn with a 75% bank and a budget of 4,800 in each currency.
@@ -11,6 +24,13 @@ We found 9 automatic mowers priced in Australian dollars and 8 in New Zealand do
 - [Check Australian cutting heights](AU-BUFFALO-KIKUYU-2027.md) or [compare New Zealand slope limits](NZ-STEEP-SECTIONS-2027.md).
 
 ## Before CES 2027
+
+Two local checkout examples for mowers with LiDAR and cameras, before delivery and taxes where applicable.
+
+- United States on 28 December. [LUBA mini 2 AWD 1500](https://bestrobotmower.co/mowers/mammotion-luba-mini-2-awd?utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=packs-dec29) fell from US$1,699 to US$1,649 with `MAMMOTIONUS50` for new customers.
+- Canada on 29 December. [MOVA LiDAX Ultra 1000](https://bestrobotmower.co/ca/mova-lidax-ultra-1000?utm_source=github&utm_medium=dataset&utm_campaign=ces27ca&utm_content=packs-dec29) fell from C$1,186 to C$1,171 with `CJ15OFF`.
+
+Confirm the discount in your cart. Neither code applies to the Australian or New Zealand prices.
 
 [Compare the 2027 announcements](https://bestrobotmower.co/new-robot-mowers-2027?utm_source=github&utm_medium=dataset&utm_campaign=ces27) for release timing, the countries taking preorders and in-stock US alternatives. The Mammotion LUBA 4 AWD 3000F was listed for preorder in the UK at £2,399 and in Germany, France and the Netherlands at €2,799. Mammotion has yet to announce US availability. On the announced row, `release_year` refers to the announcement year.
 

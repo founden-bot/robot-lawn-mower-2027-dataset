@@ -6,6 +6,8 @@ For [Australia](https://bestrobotmower.co/au/summer-deals?lawn_m2=2100&min_slope
 
 For [New Zealand](https://bestrobotmower.co/nz/best-robot-mower-new-zealand-2027?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz) the match was GOKO M6 AWD at NZ$4,799. This one ships from Australia. Check freight, import charges, local support and the return address. Raising the budget adds the [New Zealand X430](https://bestrobotmower.co/nz?model=segway-navimow-x4&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz), rated for 3,000 m² there.
 
+**29 December delivery update.** GOKO expects mid-January delivery for both packs. The single battery at NZ$4,799 is rated for up to 2,000 m² per charge, so allow a recharge on this section. The dual battery at NZ$5,199 is above the budget. The [battery figures](data/m6-battery-options-2026-12-29.csv) show both options in both currencies.
+
 Those links restore the example in the comparison. Replace the measurements with your own. A 75% grade is 75 cm of rise over 1 m horizontally. Check the manual for the limit near an edge, where the mower has to brake and turn.
 
 On 2026-12-28, stores listed these 17 automatic mowers in stock. The figures are local asking prices before codes and delivery. Use the model links for current stock. Area and slope are manufacturer ratings. A lawn may take several charges to finish.

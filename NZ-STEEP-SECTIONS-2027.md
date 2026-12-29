@@ -2,6 +2,8 @@
 
 A 2,100 m² section with a 75% bank rules out the Navimow X390 on slope even though it has the largest area rating in the Segway group. The X430, X450 and GOKO M6 meet both numbers. Of those three, only the M6 was under NZ$4,800 at the time of this check.
 
+**29 December delivery update.** GOKO expects mid-January delivery for both packs. The single battery at NZ$4,799 is rated for up to 2,000 m² per charge, so allow a recharge on this section. The dual battery at NZ$5,199 is above the budget. The [battery figures](data/m6-battery-options-2026-12-29.csv) show both options in both currencies.
+
 [Try the same section at a different budget](https://bestrobotmower.co/nz/best-robot-mower-new-zealand-2027?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz)
 
 A climb of 60 cm in 80 cm horizontally is a 75% grade. Check the steepest spot and the turn at the bottom separately. A published maximum can apply only to the middle of the mowing area. The manual for your exact local version gives the boundary rules.
