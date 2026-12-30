@@ -1,6 +1,18 @@
 # Robot lawn mower data for the 2027 buying season
 
-This 2026-12-28 snapshot covers **93 machines from 23 brands**. It includes 91 released automatic models, one announced model and one remote-controlled mower. Of the released automatic models, 51 had a current US price and confirmed stock. [Check current prices](https://bestrobotmower.co/) before buying.
+This 2026-12-30 snapshot covers **93 machines from 23 brands**. It includes 91 released automatic models, one announced model and one remote-controlled mower. Of the released automatic models, 51 had a current US price and confirmed stock. [Check current prices](https://bestrobotmower.co/) before buying.
+
+## What will $1,000 buy for 5,000 square feet of grass?
+
+With a 20% slope, nine US models in the [30 December comparison](data/mower-lawn-fit-2026-12-30.csv) met those limits. The Anthbot M5 at $679 and M5 LiDAR at $949 have the same 500 m² area and 45% slope ratings. The $270 difference buys a change in navigation. The cheaper model uses satellite positioning with cameras. The other measures distances with a laser and uses cameras.
+
+[All nine options](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare) · [Eight with RTK satellite positioning](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare) · [One with LiDAR](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&navigation=LiDAR&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare)
+
+For the same exercise in summer, enter 2,100 m², a 75% slope and 4,800 in local currency. [Two RTK models fit in Australia](https://bestrobotmower.co/au/summer-deals?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27au&utm_content=lawn-fit#compare) and [one fits in New Zealand](https://bestrobotmower.co/nz/best-robot-mower-new-zealand-2027?lawn_m2=2100&min_slope_pct=75&max_price_local=4800&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=summer27nz&utm_content=lawn-fit#compare). Check the separate slope limit at the lawn edge.
+
+The [ten-market file](data/mower-lawn-fit-2026-12-30.csv) has 119 model and market pairs with stock at the stores we checked. The comparison covers a selection of stores. The full catalog includes additional sellers. Prices exclude delivery and checkout codes. Filter by market before comparing prices. To repeat the US calculation, multiply square feet by 0.09290304. A 20% grade is a rise of 2 feet over 10 horizontal feet.
+
+On 30 December we corrected the US iGarden R55 price to $1,199. From 14 to 29 December our reader took the $899 R35 price from the shared product page. We withdrew those R55 readings. The earlier R55 prices are unknown.
 
 ## Can a GOKO M6 mow 3,000 m² on one charge?
 
@@ -47,7 +59,7 @@ Confirm the discount in your cart. Neither code applies to the Australian or New
 
 Use `get_regional_in_stock_mowers` with `market` set to `au` or `nz`. Try `lawn_m2` 2100, `min_slope_pct` 75, `max_price_local` 4800 and `navigation` set to `RTK`. Open `deals_url` to change those measurements. The same tool supports `uk`, `de`, `fr`, `nl` and `ca`.
 
-Use `compare_robot_mower_releases` for announcements and preorder markets, `list_robot_mower_deals` for price drops and checkout code eligibility, or `compare_robot_mowers` for a head-to-head comparison.
+For US listings, call `compare_robot_mower_releases` with `market` set to `us`, `lawn_m2` 464.5152, `min_slope_pct` 20 and `max_price_local` 1000. Open `stock_url` for all matching mowers. Use `list_robot_mower_deals` for price drops and checkout code eligibility, or `compare_robot_mowers` for a head-to-head comparison.
 
 [Assistant guide](https://bestrobotmower.co/assistants) · [Tool list](https://bestrobotmower.co/.well-known/mcp/server-card.json) · [OpenAPI](https://bestrobotmower.co/openapi.json) · [Site overview](https://bestrobotmower.co/llms.txt)
 

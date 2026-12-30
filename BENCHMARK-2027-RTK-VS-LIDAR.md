@@ -1,6 +1,6 @@
 # How US robot mower prices compare by navigation
 
-On 2026-12-28, 51 automatic models had both a live US price and a positive stock reading. Each model counts once. The figures below are the middle values after sorting each column, averaging the two middle values for an even count. Blank values drop out of that column. Displayed medians are rounded to the nearest whole unit.
+On 2026-12-30, 51 automatic models had both a live US price and a positive stock reading. Each model counts once. The figures below are the middle values after sorting each column, averaging the two middle values for an even count. Blank values drop out of that column. Displayed medians are rounded to the nearest whole unit.
 
 | Navigation | Models | Median US price | Median area (m²) | Median slope (%) |
 |---|---:|---:|---:|---:|
@@ -12,6 +12,8 @@ On 2026-12-28, 51 automatic models had both a live US price and a positive stock
 An RTK model can also use cameras. A model with both RTK and LiDAR appears only in the combined group. Differences in deck size, area and drive affect the price too. These are specifications and advertised prices. We did not run a canopy trial.
 
 [Download the rows behind the table](data/rtk-vs-lidar-canopy-2027.csv) · [Open the full catalog](data/mowers-2027.json)
+
+On 30 December we corrected the US iGarden R55 price to $1,199. From 14 to 29 December our reader took the $899 R35 price from the shared product page. We withdrew those R55 readings. The earlier R55 prices are unknown.
 
 ## Check a 2027 announcement against a model you can buy
 
