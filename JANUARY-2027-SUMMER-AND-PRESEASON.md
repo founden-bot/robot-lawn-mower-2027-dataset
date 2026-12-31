@@ -30,6 +30,7 @@ Amazon Australia currently lists no mainstream wire-free RTK or LiDAR robot mowe
 | DE / NL / FR | Mammotion EU | Yuka Mini 2 / Luba Mini 2 AWD / Luba 3 AWD | EUR 849 / 1,499 / 2,249 | Direct EU stock | [/de](https://bestrobotmower.co/de?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
 | DE / NL / FR | Anthbot EU | M5 / M9 / M5 Pro / M9 Pro / N8 | EUR 629 to 1,599 | Code `ABAFF10` takes 5% off EUR 600+ through Mar 2, 2027 | [/de](https://bestrobotmower.co/de?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
 | DE / AT / NL | tink DE / AT / NL | Roborock RockNeo Q110H / Husqvarna 410VE NERA / Dreame A1 | EUR 898.95 / 2,479 / 1,779.95 | Verified in stock via Awin feed | [/de](https://bestrobotmower.co/de?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
+| UK | Tooled Up UK | Bosch Visimow 18V 200 (4Ah Kit) | GBP 434.95 | Verified in stock Dec 31 (GBP 15 below My Tool Shed UK) | [/uk](https://bestrobotmower.co/uk?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
 | UK | My Tool Shed UK | Bosch Visimow 18V 200 | GBP 449.95 | In stock | [/uk](https://bestrobotmower.co/uk?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
 | UK | eufy UK / Mammotion UK | eufy C15 / E15 Gen 2 / Luba Mini 2 AWD / Luba 4 AWD | GBP 999 / 1,499 / 1,499 / 2,399 | In stock | [/uk](https://bestrobotmower.co/uk?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-summer-preseason) |
 
