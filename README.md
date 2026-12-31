@@ -4,6 +4,8 @@ This 2026-12-30 snapshot covers **93 machines from 23 brands**. It includes 91 r
 
 ## What will $1,000 buy for 5,000 square feet of grass?
 
+- **[January 2027 Peak-Summer AU/NZ & Early-2027 Pre-Season Verified Stock Check](./JANUARY-2027-SUMMER-AND-PRESEASON.md)** (AUD, NZD, EUR, GBP, USD, CAD live dealer inventory as of Dec 31, 2026)
+
 With a 20% slope, nine US models in the [30 December comparison](data/mower-lawn-fit-2026-12-30.csv) met those limits. The Anthbot M5 at $679 and M5 LiDAR at $949 have the same 500 m² area and 45% slope ratings. The $270 difference buys a change in navigation. The cheaper model uses satellite positioning with cameras. The other measures distances with a laser and uses cameras.
 
 [All nine options](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare) · [Eight with RTK satellite positioning](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&navigation=RTK&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare) · [One with LiDAR](https://bestrobotmower.co/new-robot-mowers-2027?shop=us&lawn_m2=464.5152&min_slope_pct=20&max_price_local=1000&navigation=LiDAR&utm_source=github&utm_medium=dataset&utm_campaign=ces27us&utm_content=lawn-fit#compare)
