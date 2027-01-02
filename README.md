@@ -1,5 +1,7 @@
 # Robot lawn mower data for the 2027 buying season
 
+> **Jan 2, 2027 Live Price Alert:** [Pre-CES 2027 Segway Navimow X3 Clearance (-43% to -56% US, In Stock) & Peak January AU/NZ Summer Stock](./PRE-CES-2027-CLEARANCE-AND-AUNZ-SUMMER.md) - Segway Navimow X330 ($1,299, was $2,299), X350 ($1,599, was $2,799), X390 ($1,999, was $4,499) at [BestRobotMower.co/deals](https://bestrobotmower.co/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027-ces-x3), plus live AU/NZ summer AUD & NZD stock from A$2,299 ([AU Summer Deals](https://bestrobotmower.co/au/summer-deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027-summer-au) | [NZ Delivery](https://bestrobotmower.co/nz?utm_source=github&utm_medium=readme&utm_campaign=jan2027-summer-nz)).
+
 > **New (January 2, 2027):** [Wire-Free RTK & 3D LiDAR Robot Mowers Compared by Slope, Acreage & Live Stock (AU/NZ Summer & US/EU Pre-Season)](./SLOPE-ACREAGE-WIRE-FREE-JAN2027.md) (verified live across AU, NZ, US, UK, DE, NL, and FR).
 
 This 2026-12-30 snapshot covers **93 machines from 23 brands**. It includes 91 released automatic models, one announced model and one remote-controlled mower. Of the released automatic models, 51 had a current US price and confirmed stock. [Check current prices](https://bestrobotmower.co/) before buying.
