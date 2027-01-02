@@ -1,5 +1,7 @@
 # Robot lawn mower data for the 2027 buying season
 
+> **New (January 2, 2027):** [Wire-Free RTK & 3D LiDAR Robot Mowers Compared by Slope, Acreage & Live Stock (AU/NZ Summer & US/EU Pre-Season)](./SLOPE-ACREAGE-WIRE-FREE-JAN2027.md) (verified live across AU, NZ, US, UK, DE, NL, and FR).
+
 This 2026-12-30 snapshot covers **93 machines from 23 brands**. It includes 91 released automatic models, one announced model and one remote-controlled mower. Of the released automatic models, 51 had a current US price and confirmed stock. [Check current prices](https://bestrobotmower.co/) before buying.
 
 ## What will $1,000 buy for 5,000 square feet of grass?
